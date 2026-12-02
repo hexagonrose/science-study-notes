@@ -6,7 +6,13 @@
 *{box-sizing:border-box}body{margin:0;color:var(--ink);font:16px/1.75 "Inter","Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}header{border-bottom:1px solid var(--line);padding:14px max(5vw,20px);font-weight:750;color:var(--green)}header span{float:right;color:#526660;font-weight:400}main{max-width:1040px;margin:auto;padding:28px clamp(16px,4vw,46px) 60px}h1,h2,h3{line-height:1.3;letter-spacing:-.035em}h1{font-size:clamp(34px,6vw,62px);margin:8px 0 12px}h2{font-size:clamp(26px,4vw,38px);margin:8px 0 16px}h3{font-size:22px;margin:32px 0 10px}p{margin:9px 0}small,time{color:#526660}.hero{background:#123f39;color:white;padding:clamp(20px,4vw,44px);border-radius:14px;position:relative;overflow:hidden}.hero::after{content:"";position:absolute;width:210px;height:210px;border:1px solid #ffffff45;border-radius:50%;right:-65px;top:-70px;box-shadow:0 0 0 24px #ffffff0c,0 0 0 48px #ffffff0c,0 0 0 72px #ffffff0c;pointer-events:none}.hero p{max-width:640px}.hero a{color:white}.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:18px 0}.days a,.box,details{border:1px solid var(--line);border-radius:10px;padding:16px 20px}.days a{color:var(--ink);text-decoration:none}.days a:hover,.days a:focus{background:var(--paper)}.days b,.days small{display:block}.days small{font-size:14px}article{padding:34px 0;border-top:2px solid var(--green);margin-top:28px;scroll-margin:12px}summary{cursor:pointer;font-weight:650}details{margin:10px 0}button,select,textarea,input{font:inherit}button{background:var(--green);color:white;border:0;border-radius:6px;padding:9px 16px;cursor:pointer}label{display:block;margin:10px 0}input[type=range]{width:min(100%,260px);vertical-align:middle;accent-color:var(--green)}.lab{background:var(--paper);padding:16px 20px;border-left:3px solid var(--green);margin:14px 0}.lab h4{margin:0}.result{display:block;font-weight:700;color:var(--green)}textarea{display:block;width:100%;border:1px solid var(--line);border-radius:6px;padding:10px;min-height:80px}a{color:var(--green)}.eq{font:600 20px/1.7 Georgia,serif}li{margin:5px 0}footer{border-top:1px solid var(--line);padding-top:20px}.notice{color:#83460c}.status{font-size:14px}.lab b{font-variant-numeric:tabular-nums}@media(max-width:500px){header span{display:none}.days{grid-template-columns:1fr}}
 main>section:not(.hero){margin-block:28px}.lab svg,figure svg{display:block;width:100%;max-width:570px;height:auto}.lab figure,details figure{margin:12px 0}.lab figcaption{font-size:14px}.lab input{max-width:100%}section,article,.lab{min-width:0}
 @media(max-width:540px){.lab input[type=range]{display:block;width:100%}.lab{padding:14px}.hero::after{display:none}}
-</style></head><body><header>학습 노트 <span>물리학 · 화학</span></header><main>
+main > article {display:none}
+main > article:target {display:block;border-top:0;margin-top:0;padding-top:0}
+main:has(> article:target) > section {display:none}
+.contents-link {display:block;width:fit-content;padding:8px 0;font-weight:650}
+article > .contents-link:first-child {position:sticky;top:0;z-index:2;background:white;padding:8px 14px;border:1px solid var(--line);border-radius:7px;margin-bottom:18px}
+article > .contents-link:last-child {margin-top:20px}
+</style></head><body><header>학습 노트 <span>물리학 · 화학</span></header><main id="contents">
 <section class="hero"><h1>물리학과 화학 공부 노트</h1><p>수업별 개념과 실험, 문제 풀이와 재도전 기록</p></section>
 <section><h2>물리학</h2><nav class="days" aria-label="물리학 목차"><a href="#day1"><small>Day 1</small><b>물리량, 단위와 차원 분석</b>완료 · 100점</a>
 <a href="#day2"><small>Day 2</small><b>스칼라와 벡터</b>기본 학습 완료 · 90점</a>
@@ -18,9 +24,9 @@ main>section:not(.hero){margin-block:28px}.lab svg,figure svg{display:block;widt
 <a href="#day8"><small>Day 8</small><b>역학적 에너지 보존</b>예정</a>
 <a href="#day9"><small>Day 9</small><b>운동량과 충격량</b>예정</a>
 <a href="#physics-future"><small>이후</small><b>진동, 파동, 고전역학 심화</b>예정</a>
-</nav><p>고전역학 → 전자기학 → 열역학 → 양자역학 → 통계역학 → 고체물리 → 표면물리 → 계산물리(DFT, MD, NEB, MLIP)</p></section>
+</nav><p>고전역학 → 전자기학 → 열역학 → 양자역학 → 통계역학 → 고체물리 → 표면물리 → 계산물리(DFT, MD, NEB, MLIP)</p><p>12/05 주간 핵심 복습 · 12/06 가벼운 선택 복습</p></section>
 <section><h2>화학</h2><nav class="days" aria-label="화학 목차"><a href="#chem-day1"><small>Day 1</small><b>물질 분류, 원자와 분자, 몰, 아보가드로 수, 동위원소</b>오답 재도전 정답 확인 · 점수 미확인</a><a href="#chem-day2"><small>Day 2</small><b>화학 반응식, 제한 반응물, 수율, 산화수, 화학 평형</b>답안 제출 확인 · 점수 미확인</a><a href="#chem-future"><small>이후</small><b>화학 장기 학습 계획</b>예정</a></nav></section>
-<article id="day1"><small>물리학 · Day 1</small><h2>물리량, 단위와 차원 분석</h2>
+<article id="day1"><a class="contents-link" href="#contents">전체 목차</a><small>물리학 · Day 1</small><h2>물리량, 단위와 차원 분석</h2>
 <p>물리량은 측정할 수 있는 성질이며 측정값은 수치와 단위의 곱이다. 1 m와 100 cm는 같은 길이다. 차원은 단위를 바꿔도 유지되는 종류로, 역학에서는 질량 M, 길이 L, 시간 T를 조합한다.</p>
 <p>힘은 kg·m/s²(N), 에너지는 N·m(J), 응력은 N/m²(Pa)이다. 에너지를 위치로 두 번 미분한 Hessian 성분은 J/m², 표면에너지도 J/m²로 나타낸다. 같은 차원을 갖는 양도 물리적 의미는 다를 수 있다.</p>
 <p>작은 진폭의 단진자에서 주기가 길이와 중력가속도로 결정된다면 τ = C√(ℓ/g)이다. 차원 일치는 식이 타당하기 위한 필요조건이며 무차원 계수 C는 추가 정보로 결정한다.</p>
@@ -38,8 +44,8 @@ main>section:not(.hero){margin-block:28px}.lab svg,figure svg{display:block;widt
 <details data-q="1-4"><summary>4 · 중　용수철 주기</summary><p>F = −kx인 용수철에서 k의 차원과 τ = Cmᵅkᵝ의 지수를 구하고 질량이 4배일 때 주기를 비교하라.</p></details>
 <details data-q="1-5"><summary>5 · 상　확산과 RMS 변위</summary><p>R = CDᵅtᵝ, [D] = L²T⁻¹에서 두 지수를 구하라. RMS 변위가 2배가 되는 데 필요한 시간, 직선 운동과의 차이, 공간 차원에 따른 C의 결정 가능성을 설명하라.</p></details>
 <details data-q="1-6"><summary>6 · 상 · 보너스　열평형의 속력</summary><p>vᵣₘₛ = CmᵅTᵝ(k<sub>B</sub>)<sup>γ</sup> (k<sub>B</sub>는 볼츠만 상수)에서 볼츠만 상수의 차원과 지수를 구하라. 질량비가 1:16인 수소와 산소의 RMS 속력과 평균 운동에너지를 같은 온도에서 비교하라.</p></details>
-<h3>채점 기록</h3><p>최종 100점. 확산 문제의 입력 누락을 정정했고 보너스까지 정답. 필수 재도전 없음.</p></article>
-<article id="day2"><small>물리학 · Day 2</small><h2>스칼라와 벡터</h2>
+<h3>채점 기록</h3><p>최종 100점. 확산 문제의 입력 누락을 정정했고 보너스까지 정답. 필수 재도전 없음.</p><a class="contents-link" href="#contents">전체 목차</a></article>
+<article id="day2"><a class="contents-link" href="#contents">전체 목차</a><small>물리학 · Day 2</small><h2>스칼라와 벡터</h2>
 <p>거리와 속력은 크기만으로 표현하는 스칼라다. 변위는 시작점에서 끝점으로 향하는 벡터이며, 속도에도 방향이 있다.</p>
 <p>내적은 한 벡터가 다른 벡터 방향으로 얼마나 투영되는지를 반영한다. 일정한 힘이 한 일은 W = F · Δr이다. 외적은 두 벡터가 만드는 평면에 수직이며 토크 r × F와 각운동량 r × p의 방향을 정한다.</p>
 <p>회전 행렬은 QᵀQ = I를 만족한다. 좌표를 함께 회전해도 길이와 내적은 보존된다. MLIP에서 에너지는 전체 회전에 불변이고 힘은 원자 구조와 함께 회전한다. 위치와 힘은 극벡터, 토크와 각운동량은 축벡터다. 공간 반전에서는 극벡터의 부호가 바뀌고 축벡터는 유지된다.</p>
@@ -54,8 +60,8 @@ main>section:not(.hero){margin-block:28px}.lab svg,figure svg{display:block;widt
 <details data-q="2-4"><summary>4 · 중　회전 불변성</summary><p>A = (2,1), B = (1,3)을 반시계 방향으로 90° 회전시키고 회전 전후의 내적을 비교하라. 임의의 회전에서도 내적이 보존됨을 증명하라.</p></details>
 <details data-q="2-5"><summary>5 · 상　힘의 등변성 · 재도전 (a), (b)</summary><p>(a) E(QR) = E(R), Fᵢ = −∇ᵢE일 때 Fᵢ(QR) = QFᵢ(R)을 증명하라. (b) 별도의 equivariance loss가 필요한지 설명하라.</p></details>
 <details data-q="2-6"><summary>6 · 상 · 보너스　전체 토크</summary><p>회전에 불변인 에너지로부터 전체 토크 Σrᵢ × Fᵢ = 0을 증명하라.</p></details>
-<h3>채점 기록</h3><p>90점. 1~4번 정답. 5(a)는 결론이 맞았으나 미분 변수, 음의 부호, Jacobian transpose를 명시한 증명이 필요하다. 5(b)는 미응답. 5(a), 5(b) 재도전, 보너스는 선택.</p><details><summary>5번 재도전 힌트</summary><p>r′ = Qr로 두고 원래 좌표와 회전 좌표에 대한 gradient를 구분하자. Chain rule과 QᵀQ = I를 활용해 보자.</p></details></article>
-<article id="day3"><small>물리학 · Day 3</small><h2>운동학</h2>
+<h3>채점 기록</h3><p>90점. 1~4번 정답. 5(a)는 결론이 맞았으나 미분 변수, 음의 부호, Jacobian transpose를 명시한 증명이 필요하다. 5(b)는 미응답. 5(a), 5(b) 재도전, 보너스는 선택.</p><details><summary>5번 재도전 힌트</summary><p>r′ = Qr로 두고 원래 좌표와 회전 좌표에 대한 gradient를 구분하자. Chain rule과 QᵀQ = I를 활용해 보자.</p></details><a class="contents-link" href="#contents">전체 목차</a></article>
+<article id="day3"><a class="contents-link" href="#contents">전체 목차</a><small>물리학 · Day 3</small><h2>운동학</h2>
 <p>위치를 순서대로 미분하면 속도, 가속도, jerk를 얻는다. 속력은 속도의 크기다. 속력이 0이 아닌 순간 접선 가속도 d|v|/dt = (v · a)/|v|는 속력 변화를, 법선 가속도는 진행 방향 변화를 나타낸다.</p>
 <p>일정한 가속도를 시간에 대해 적분하면 v = v₀ + at, 한 번 더 적분하면 x = x₀ + v₀t + at²/2이다. Taylor 전개는 현재 시점에서의 도함수로 다음 위치를 근사한다.</p>
 <p>Position Verlet은 앞뒤 시점의 Taylor 전개를 더해 xₙ₊₁ = 2xₙ − xₙ₋₁ + aₙΔt²로 진행한다. Velocity Verlet은 xₙ₊₁ = xₙ + vₙΔt + aₙΔt²/2로 위치를 갱신한 뒤 새 가속도를 구하고 vₙ₊₁ = vₙ + (aₙ + aₙ₊₁)Δt/2로 속도를 갱신한다.</p>
@@ -73,8 +79,8 @@ main>section:not(.hero){margin-block:28px}.lab svg,figure svg{display:block;widt
 <details data-q="3-4"><summary>4 · 중　등속 원운동</summary><p>r(t) = (R cos ωt, R sin ωt)에서 속도와 가속도를 유도하고 가속도의 방향과 속력이 일정한 이유를 설명하라.</p></details>
 <details data-q="3-5"><summary>5 · 상　Verlet 안정 조건</summary><p>U = ½kx², ω = √(k/m)인 조화 진동자의 Verlet 점화식과 특성방정식을 유도하고 모든 초기조건에서 진폭이 유계인 timestep 조건을 구하라.</p></details>
 <details data-q="3-6"><summary>6 · 상 · 보너스　질량과 timestep</summary><p>결합 강성이 같고 질량비가 1:16인 진동자의 안정성 한계 timestep 비율을 구하라.</p></details>
-<h3>채점 기록</h3><p>초회 90점, 오답 재도전 후 100점. 보너스 정답, 필수 재도전 완료. 속력 변화율의 부호, 복소수 켤레근과 절댓값, 안정 조건과 경계, 질량비에 따른 timestep 한계, 안정성과 정확도의 차이를 수정했다. Hessian, 정상모드, 액체의 INM 분석은 이후로 보류한다.</p></article>
-<article id="day4"><time datetime="2026-12-01">Day 4 · 2026.12.01 · 30분</time><h2>뉴턴의 운동법칙</h2>
+<h3>채점 기록</h3><p>초회 90점, 오답 재도전 후 100점. 보너스 정답, 필수 재도전 완료. 속력 변화율의 부호, 복소수 켤레근과 절댓값, 안정 조건과 경계, 질량비에 따른 timestep 한계, 안정성과 정확도의 차이를 수정했다. Hessian, 정상모드, 액체의 INM 분석은 이후로 보류한다.</p><a class="contents-link" href="#contents">전체 목차</a></article>
+<article id="day4"><a class="contents-link" href="#contents">전체 목차</a><time datetime="2026-12-01">Day 4 · 2026.12.01 · 30분</time><h2>뉴턴의 운동법칙</h2>
 <h3>속력 변화에서 힘으로</h3><p>속도가 0이 아닌 순간에 속력의 변화율은 <b>(v · a) / |v|</b>다. 가속도가 속도와 수직이면 그 순간 속력은 그대로지만 운동 방향은 달라질 수 있다.</p>
 <ol><li><b>관성</b> — 관성계에서 알짜힘이 0이면 속도 벡터가 일정하다. 등속 직선 운동도 여기에 포함된다.</li><li><b>가속도</b> — 알짜힘은 운동량 p = mv의 시간 변화율이다. 질량이 일정하면 ΣF = ma이며, 1 N = 1 kg·m/s²이다.</li><li><b>작용·반작용</b> — 발이 땅을 뒤로 밀 때 땅이 발을 앞으로 민다. 두 힘은 서로 다른 물체에 작용한다. 한 물체에 작용하는 여러 힘의 합이 0이면 그 물체는 힘의 평형 상태다.</li></ol>
 <div class="lab" data-lab="force"><h4>힘과 질량을 바꿔 보기</h4></div>
@@ -87,8 +93,8 @@ main>section:not(.hero){margin-block:28px}.lab svg,figure svg{display:block;widt
 <details data-q="4-3"><summary>3 · 중　두 물체의 접촉력</summary><p>마찰 없는 수평면에 A(3 kg)와 B(5 kg)가 맞닿아 있다. A에 오른쪽으로 32 N을 가할 때 (a) 가속도와 (b) 접촉력을 구하라. (c) B를 왼쪽으로 32 N으로 밀면 접촉력은 얼마인가? (d) 차이를 설명하라.</p></details>
 <details data-q="4-4"><summary>4 · 중　엘리베이터와 체중계</summary><p>64 kg인 사람이 체중계에 섰다. 위를 양으로 잡고 0~2초, 2~6초, 6~8초의 (a) 가속도와 (b) 체중계 눈금(N)을 구하라. (c) 마지막 구간에서 위로 이동하면서도 눈금이 작아질 수 있는 이유는?</p><figure><svg viewBox="0 0 380 165" role="img" aria-labelledby="elevator-title"><title id="elevator-title">0~2초에 0에서 4 m/s로 선형 증가, 2~6초에 일정, 6~8초에 0으로 선형 감소</title><path d="M42 30v100h300" fill="none" stroke="currentColor"/><path d="M42 130L112 50H252L322 130" fill="none" stroke="#136658" stroke-width="3"/><g fill="currentColor" font-size="13"><text x="5" y="20">속도 (m/s)</text><text x="24" y="54">4</text><text x="38" y="148">0</text><text x="108" y="148">2</text><text x="248" y="148">6</text><text x="318" y="148">8</text><text x="314" y="164">시간 (s)</text></g></svg></figure></details>
 <details data-q="4-5"><summary>5 · 상 · 선택　시간에 따라 변하는 힘</summary><p>F(t) = F₀ cos(ωt), F₀, ω &gt; 0이며 x(0) = v(0) = 0이다. (a) 가속도, (b) 속도와 위치, (c) 한 주기 뒤 위치와 속도를 구하라. (d) 질량을 두 배로 하면 최대 변위는 어떻게 변하는가?</p></details>
-<h3>연구와 연결하기 · 원자의 운동</h3><p>위치에 따라 에너지가 변하면 원자 i의 힘은 Fᵢ = −∇ᵢE다. MD에서는 그 힘으로 가속도 Fᵢ/mᵢ를 구해 위치와 속도를 갱신한다. 같은 힘이면 가벼운 원자일수록 가속도가 크다.</p></article>
-<article id="day5"><time datetime="2026-12-02">Day 5 · 2026.12.02 · 30분</time><h2>힘의 평형, 마찰력과 장력</h2>
+<h3>연구와 연결하기 · 원자의 운동</h3><p>위치에 따라 에너지가 변하면 원자 i의 힘은 Fᵢ = −∇ᵢE다. MD에서는 그 힘으로 가속도 Fᵢ/mᵢ를 구해 위치와 속도를 갱신한다. 같은 힘이면 가벼운 원자일수록 가속도가 크다.</p><a class="contents-link" href="#contents">전체 목차</a></article>
+<article id="day5"><a class="contents-link" href="#contents">전체 목차</a><time datetime="2026-12-02">Day 5 · 2026.12.02 · 30분</time><h2>힘의 평형, 마찰력과 장력</h2>
 <h3>경사면에 맞춰 좌표축 잡기</h3><p>경사면 아래쪽을 양으로 잡으면 중력의 평행 성분은 mg sin θ, 면 안쪽 성분은 mg cos θ다. 추가 외력과 마찰이 없고 물체가 면과 접촉하면 N = mg cos θ, a = g sin θ가 된다.</p>
 <div class="lab" data-lab="incline"><h4>경사각에 따른 힘 분해 · 1 kg</h4></div>
 <h3>물체가 미끄러지기 직전</h3><p>정지 마찰력은 접촉면이 미끄러지지 않도록 필요한 만큼 변한다. 그 크기의 상한은 μₛN이다. 미끄러지기 시작하면 단순 모형에서 운동 마찰력의 크기는 μₖN이다.</p>
@@ -101,8 +107,13 @@ main>section:not(.hero){margin-block:28px}.lab svg,figure svg{display:block;widt
 <details data-q="5-3"><summary>3 · 중　마찰이 있는 연결 물체</summary><p>수평면의 A(6 kg)가 도르래를 통해 매달린 B(4 kg)와 연결된다. μₛ = 0.3, μₖ = 0.2이다. (a) 정지 상태를 유지할 수 있는가? (b) 가속도와 (c) 장력을 구하라. (d) 운동 도중 줄이 끊어진 직후 각각의 가속도는?</p></details>
 <details data-q="5-4"><summary>4 · 중　경사면과 도르래</summary><p>마찰 없는 30° 경사면의 A(8 kg)가 매달린 B(6 kg)와 연결된다. (a) 정지에서 놓았을 때 운동 방향, (b) 가속도 크기, (c) 장력을 구하라. (d) B가 몇 kg이면 정지 상태가 유지되는가?</p></details>
 <details data-q="5-5"><summary>5 · 상 · 선택　최적의 힘 방향</summary><p>질량 m인 물체가 거친 수평면 위에서 오른쪽으로 미끄러진다. 0 &lt; F &lt; mg인 힘으로 수평에서 θ만큼 위로 당기며 μₖ &gt; 0이다. (a) N(θ), (b) a(θ), (c) 가속도를 최대로 하는 당김 각도를 구하라. (d) μₖ가 0에 가까워지면 최적 각도는 어떻게 되는가?</p></details>
-<h3>연구와 연결하기 · DFT 구조 최적화</h3><p>네 원자의 잔류 힘 크기가 각각 0.005, 0.005, 0.012, 0.012 eV/Å이고 전체 힘 벡터의 합은 0이라고 하자. 모든 좌표가 자유로운 경우 VASP의 EDIFFG = −0.01 기준에서는 두 원자가 허용값을 넘는다. 개별 원자의 힘을 확인해야 한다.</p></article>
-<section class="box"><h2>물리학 학습 예정</h2><p>향후 Day 번호와 세부 주제는 실제 진도에 따라 달라질 수 있다.</p><ul><li id="day6">Day 6 · 일과 운동에너지 · 예정</li><li id="day7">Day 7 · 보존력과 위치에너지 · 예정</li><li id="day8">Day 8 · 역학적 에너지 보존 · 예정</li><li id="day9">Day 9 · 운동량과 충격량 · 예정</li><li id="physics-future">이후 · 진동, 파동, 고전역학 심화</li></ul><p>12/05 주간 핵심 복습 · 12/06 가벼운 선택 복습</p></section><article id="chem-day1"><small>화학 · Day 1</small><h2>물질 분류, 원자와 분자, 몰, 아보가드로 수, 동위원소</h2><p>오답 재도전 정답 확인 · 점수 미확인</p></article><article id="chem-day2"><small>화학 · Day 2</small><h2>화학 반응식, 제한 반응물, 수율, 산화수, 화학 평형</h2><p>답안 제출 확인 · 점수 미확인</p></article><section id="chem-future" class="box"><h2>화학 장기 학습 계획</h2><p>일반화학, 양자화학, 물리화학, 유기화학, 무기화학, 분석화학, 전기화학, 표면·고체·재료화학, 계산화학</p><p>후속 수업은 원문과 채점 결과가 확인되면 추가한다.</p></section>
+<h3>연구와 연결하기 · DFT 구조 최적화</h3><p>네 원자의 잔류 힘 크기가 각각 0.005, 0.005, 0.012, 0.012 eV/Å이고 전체 힘 벡터의 합은 0이라고 하자. 모든 좌표가 자유로운 경우 VASP의 EDIFFG = −0.01 기준에서는 두 원자가 허용값을 넘는다. 개별 원자의 힘을 확인해야 한다.</p><a class="contents-link" href="#contents">전체 목차</a></article>
+<article id="day6"><a class="contents-link" href="#contents">전체 목차</a><small>물리학 · Day 6 · 예정</small><h2>일과 운동에너지</h2><p>향후 Day 번호와 세부 주제는 실제 진도에 따라 달라질 수 있다.</p><a class="contents-link" href="#contents">전체 목차</a></article>
+<article id="day7"><a class="contents-link" href="#contents">전체 목차</a><small>물리학 · Day 7 · 예정</small><h2>보존력과 위치에너지</h2><p>향후 Day 번호와 세부 주제는 실제 진도에 따라 달라질 수 있다.</p><a class="contents-link" href="#contents">전체 목차</a></article>
+<article id="day8"><a class="contents-link" href="#contents">전체 목차</a><small>물리학 · Day 8 · 예정</small><h2>역학적 에너지 보존</h2><p>향후 Day 번호와 세부 주제는 실제 진도에 따라 달라질 수 있다.</p><a class="contents-link" href="#contents">전체 목차</a></article>
+<article id="day9"><a class="contents-link" href="#contents">전체 목차</a><small>물리학 · Day 9 · 예정</small><h2>운동량과 충격량</h2><p>향후 Day 번호와 세부 주제는 실제 진도에 따라 달라질 수 있다.</p><a class="contents-link" href="#contents">전체 목차</a></article>
+<article id="physics-future"><a class="contents-link" href="#contents">전체 목차</a><small>물리학 · 이후 · 예정</small><h2>진동, 파동, 고전역학 심화</h2><p>향후 Day 번호와 세부 주제는 실제 진도에 따라 달라질 수 있다.</p><a class="contents-link" href="#contents">전체 목차</a></article>
+<article id="chem-day1"><a class="contents-link" href="#contents">전체 목차</a><small>화학 · Day 1</small><h2>물질 분류, 원자와 분자, 몰, 아보가드로 수, 동위원소</h2><p>오답 재도전 정답 확인 · 점수 미확인</p><a class="contents-link" href="#contents">전체 목차</a></article><article id="chem-day2"><a class="contents-link" href="#contents">전체 목차</a><small>화학 · Day 2</small><h2>화학 반응식, 제한 반응물, 수율, 산화수, 화학 평형</h2><p>답안 제출 확인 · 점수 미확인</p><a class="contents-link" href="#contents">전체 목차</a></article><article id="chem-future"><a class="contents-link" href="#contents">전체 목차</a><h2>화학 장기 학습 계획</h2><p>일반화학, 양자화학, 물리화학, 유기화학, 무기화학, 분석화학, 전기화학, 표면·고체·재료화학, 계산화학</p><p>후속 수업은 원문과 채점 결과가 확인되면 추가한다.</p><a class="contents-link" href="#contents">전체 목차</a></article>
 <footer><h3>다음 채팅에서 이어가기</h3><p>풀이는 이 브라우저에 자동 저장된다. 학습 기록을 복사해 공부하던 채팅에 붙여 넣으면 작성한 답에 이어 힌트를 받을 수 있다.</p><button id="copy">학습 기록 복사</button> <span id="message" role="status"></span><textarea hidden id="manual" aria-label="수동 복사용 학습 기록"></textarea><p><a href="https://openstax.org/books/university-physics-volume-1/pages/5-7-drawing-free-body-diagrams">OpenStax · 자유물체도</a>　<a href="https://openstax.org/books/university-physics-volume-1/pages/6-2-friction">OpenStax · 마찰</a></p></footer></main>
 <script>
 const fmt = n => n.toFixed(2);
