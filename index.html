@@ -20,7 +20,7 @@ article > .contents-link:last-child {margin-top:20px}
 <a href="#day4"><small>Day 4</small><b>뉴턴의 운동법칙</b>수업 제공 · 답안 대기</a>
 <a href="#day5"><small>Day 5</small><b>힘의 평형, 마찰력과 장력</b>수업 제공 · 답안 대기</a>
 <a href="#day6"><small>Day 6</small><b>일과 운동에너지</b>수업 제공 · 답안 대기</a>
-<a href="#day7"><small>Day 7</small><b>보존력과 위치에너지</b>예정</a>
+<a href="#day7"><small>Day 7</small><b>보존력과 위치에너지</b>수업 제공 · 답안 대기</a>
 <a href="#day8"><small>Day 8</small><b>역학적 에너지 보존</b>예정</a>
 <a href="#day9"><small>Day 9</small><b>운동량과 충격량</b>예정</a>
 <a href="#physics-future"><small>이후</small><b>진동, 파동, 고전역학 심화</b>예정</a>
@@ -120,7 +120,22 @@ article > .contents-link:last-child {margin-top:20px}
 <details data-q="6-4"><summary>4 · 중　힘–위치 그래프</summary><p>2 kg 물체가 x=0에서 초기 속력 2 m/s로 +x 방향으로 움직인다. 알짜힘 Fₓ는 x=0에서 0 N, x=2 m에서 12 N까지 선형 증가하고, x=5 m까지 12 N으로 일정하며 x=8 m에서 −6 N까지 선형 감소한다. (a) 0~2, 2~5, 5~8 m 구간의 일, (b) x=8 m에서 속력, (c) 속력이 최대인 위치를 구하라.</p><figure><svg viewBox="0 0 340 190" role="img" aria-label="힘 위치 그래프: (0,0), (2,12), (5,12), (8,-6)"><path d="M35 12V158 M35 108H315" fill="none" stroke="currentColor"/><path d="M35 108L105 24H210L315 150" stroke="#136658" stroke-width="3" fill="none"/><g font-size="12" fill="currentColor"><text x="4" y="14">F (N)</text><text x="10" y="28">12</text><text x="17" y="112">0</text><text x="10" y="154">−6</text><text x="35" y="126">0</text><text x="101" y="126">2</text><text x="206" y="126">5</text><text x="311" y="126">8</text><text x="260" y="181">x (m)</text></g></svg></figure></details>
 <details data-q="6-5"><summary>5 · 상 · 선택　속력이 최대가 되는 위치</summary><p>질량 m인 입자가 x=0에서 정지 출발하며 알짜힘은 F(x)=F₀−kx, F₀,k&gt;0이다. (a) 0부터 x까지 알짜힘의 일, (b) 오른쪽으로 운동하는 동안 v(x), (c) 최대 속력과 그 위치, (d) 출발점 이후 처음 정지하는 위치를 구하고 (c),(d)가 다른 이유를 설명하라.</p></details>
 <h3>연구 연결 · MD의 운동에너지 (5분)</h3><p>고전적 MD에서 K=Σᵢ½mᵢ|vᵢ|². 원자에 작용하는 힘이 양의 일을 하면 그 원자의 운동에너지가 증가한다. 위치 에너지와 운동에너지의 교환, 총에너지 보존 및 NVE 검증은 다음 수업에서 다룬다. DFT/MLIP의 힘이 경로를 따라 한 일은 원자의 에너지 변화와 연결된다.</p><p>참고: <a href="https://openstax.org/books/university-physics-volume-1/pages/7-1-work">OpenStax §7.1 Work</a> · <a href="https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem">§7.3 Work–Energy Theorem</a>. 1번 외 문제는 수능형·일반물리 유형 자체 제작.</p><a class="contents-link" href="#contents">전체 목차</a></article>
-<article id="day7"><a class="contents-link" href="#contents">전체 목차</a><small>물리학 · Day 7 · 예정</small><h2>보존력과 위치에너지</h2><p>향후 Day 번호와 세부 주제는 실제 진도에 따라 달라질 수 있다.</p><a class="contents-link" href="#contents">전체 목차</a></article>
+<article id="day7"><a class="contents-link" href="#contents">전체 목차</a><time datetime="2026-12-04">물리학 · Day 7 · 2026.12.04 · 30분</time><h2>보존력과 위치에너지</h2><p class="status">수업 제공 · 답안 대기</p>
+<h3>복습 (3분)</h3><p>Wₙₑₜ = ΔK, W = ∫F·dr. 힘이 한 일은 부호를 가진 스칼라다. 오늘은 개별 보존력이 한 일과 위치에너지 변화의 관계를 다룬다.</p>
+<h3>개념 (7분) · 경로 의존성과 에너지 기준</h3><p>보존력(conservative force)이 한 일은 시작점과 끝점만으로 결정되며 닫힌 경로에서 총 일이 0이다. 일정한 중력과 이상적인 용수철 힘이 대표적이다. 고정된 거친 바닥 위에서 미끄러지는 물체에 작용하는 운동 마찰력은 이동 거리에 따라 일이 달라진다.</p>
+<p class="eq">ΔU = U(B) − U(A) = −W<sub>c</sub></p><p>보존력이 양의 일을 하면 위치에너지는 감소한다. U에 상수 C를 더해도 에너지 차이와 힘은 변하지 않는다. 지표면 근처에서 U<sub>g</sub>=mgy+C, 이상적 용수철에서 U<sub>s</sub>=kx²/2+C이다. x는 자연 길이에서의 부호 있는 변위다.</p>
+<div class="lab" data-lab="path7"><h4>경로에 따른 일</h4><p>수평면에서 A=(0,0), B=(3,4) m. 직선 5 m와 직각 경로 7 m를 비교한다. 중력은 수평 변위에 수직이며, 두 경로 모두 일정한 크기의 운동 마찰력이 진행 방향과 반대로 작용한다.</p></div>
+<div class="lab" data-lab="spring7"><h4>용수철의 위치에너지와 힘</h4><p>k=10 N/m. x와 에너지 기준 C를 바꿔 본다. 에너지 곡선은 이동하지만 힘은 그대로다.</p></div>
+<h3>수식 유도 (5분) · 왜 힘은 음의 gradient인가?</h3><p>보존력의 미소 일에 대해 dU=−F·dr. 1차원에서는 dU=−Fₓdx이므로 Fₓ=−dU/dx이다. 따라서 경사가 양수이면 힘은 음의 방향, 경사가 음수이면 힘은 양의 방향이다.</p><p class="eq">dU = (∂U/∂x)dx + (∂U/∂y)dy + (∂U/∂z)dz = −Fₓdx − Fᵧdy − F_z dz</p><p class="eq">F = −∇U</p><p>이상적 용수철의 Fₓ=−kx를 적분하면 U(x)−U(0)=kx²/2. 힘이 0인 점은 에너지의 정지점이다. 그것이 안정한 평형인지 여부는 주변 에너지의 변화로 판단하며, 힘이 0이라는 조건만으로 충분하지 않다.</p>
+<h3>문제 풀이 (10분)</h3><p>g=10 m/s², 관성계, 질량 일정. 별도 언급이 없으면 공기저항을 무시한다. 1~4번 기본, 5번 선택. 정답은 제출 후 확인한다.</p>
+<details data-q="7-1"><summary>1 · 하　중력과 에너지 기준</summary><p>질량 2 kg인 물체가 높이 1 m에서 4 m로 이동한다. 바닥에서 U=0이다. (a) 초기·최종 중력 위치에너지, (b) 중력이 한 일, (c) 높이 4 m에서 U=0으로 기준을 변경했을 때 두 에너지와 중력이 한 일을 구하라.</p></details>
+<details data-q="7-2"><summary>2 · 하　용수철의 압축과 인장</summary><p>k=200 N/m인 이상적인 용수철에서 자연 길이를 x=0, U=0으로 둔다. (a) x=−0.10 m, +0.20 m에서 위치에너지와 힘의 x성분을 구하라. (b) −0.10 m에서 +0.20 m로 이동하는 동안 용수철 힘이 한 일을 구하라.</p></details>
+<details data-q="7-3"><summary>3 · 중　경로에 따른 일</summary><p>거친 수평면에서 물체를 A=(0,0)에서 B=(6,8) m까지 옮긴다. 경로 I은 직선, 경로 II는 (6,0)을 거치는 직각 경로다. 두 경로에서 운동 마찰력의 크기는 3 N으로 일정하다. (a) 경로별 이동 거리, (b) 마찰력이 한 일, (c) 중력이 한 일, (d) 두 힘 중 어느 것이 보존력인지 근거를 설명하라.</p></details>
+<details data-q="7-4"><summary>4 · 중　힘에서 위치에너지 복원</summary><p>1차원 보존력 Fₓ(x)=−ax², a=6 N/m²가 작용한다. U(0)=−2 J이다. (a) U(x)를 구하라. (b) x=1 m에서 3 m까지 이동할 때 ΔU와 힘이 한 일을 구하라. (c) 미분으로 원래 힘을 복원하라.</p><small>OpenStax University Physics Vol. 1 §8.1 Example 8.1의 수치와 조건을 변형.</small></details>
+<details data-q="7-5"><summary>5 · 상 · 선택　2차원 힘과 경로 독립성</summary><p>xy평면에서 F=(cy,0), c=2 N/m인 힘을 생각하자. A=(0,0), B=(2,3) m. (a) A→(2,0)→B의 일, (b) A→(0,3)→B의 일, (c) 첫 경로로 가고 둘째 경로를 역으로 돌아오는 닫힌 경로의 일, (d) 이 영역 전체에서 F=−∇U를 만족하는 단일 위치에너지 함수 U가 존재할 수 있는지 설명하라.</p></details>
+<h3>연구 연결 (5분) · DFT와 energy-based MLIP</h3><p>원자 좌표 R에 대한 에너지 E(R)에서 Fᵢ=−∇ᵢE. 미분 가능한 단일 에너지 함수가 정의된 영역에서 이 힘의 전체 구성 공간 경로 적분은 시작과 끝의 에너지 차이로 결정된다. 예를 들어 U(r)=A(r−r₀)²+C에서 힘은 −2A(r−r₀)이다. A=1 eV/Å², r₀=2 Å인 가상 일차원 모형이다. 실제 다원자계에서는 나머지 원자 좌표도 고려한다.</p>
+<div class="lab" data-lab="atomic7"><h4>원자간 에너지의 기울기</h4><p>가상 결합 에너지 U(r)=(1 eV/Å²)(r−2 Å)². r을 변화시키며 힘의 방향을 관찰한다.</p></div>
+<p>참고: <a href="https://openstax.org/books/university-physics-volume-1/pages/8-1-potential-energy-of-a-system">OpenStax §8.1</a> · <a href="https://openstax.org/books/university-physics-volume-1/pages/8-2-conservative-and-non-conservative-forces">§8.2</a>. 4번 이외는 수능형·일반물리 유형 자체 제작.</p><a class="contents-link" href="#contents">전체 목차</a></article>
 <article id="day8"><a class="contents-link" href="#contents">전체 목차</a><small>물리학 · Day 8 · 예정</small><h2>역학적 에너지 보존</h2><p>향후 Day 번호와 세부 주제는 실제 진도에 따라 달라질 수 있다.</p><a class="contents-link" href="#contents">전체 목차</a></article>
 <article id="day9"><a class="contents-link" href="#contents">전체 목차</a><small>물리학 · Day 9 · 예정</small><h2>운동량과 충격량</h2><p>향후 Day 번호와 세부 주제는 실제 진도에 따라 달라질 수 있다.</p><a class="contents-link" href="#contents">전체 목차</a></article>
 <article id="physics-future"><a class="contents-link" href="#contents">전체 목차</a><small>물리학 · 이후 · 예정</small><h2>진동, 파동, 고전역학 심화</h2><p>향후 Day 번호와 세부 주제는 실제 진도에 따라 달라질 수 있다.</p><a class="contents-link" href="#contents">전체 목차</a></article>
@@ -254,6 +269,12 @@ Object.assign(labs,{
  workenergy6:{fields:[['알짜 일',-16,40,8,'J']],calc:([w])=>'최종 운동에너지 '+fmt(16+w)+' J · 최종 속력 '+fmt(Math.sqrt(16+w))+' m/s'}
 });
 
+Object.assign(labs,{
+ path7:{fields:[['운동 마찰력 크기',0,10,2,'N',0.5]],calc:([f])=>'직선: 5 m, 마찰의 일 '+fmt(-5*f)+' J · 직각: 7 m, 마찰의 일 '+fmt(-7*f)+' J · 중력의 일 두 경로 모두 0 J',draw(panel){plot(panel,[[[0,0],[3,4]],[[0,0],[3,0],[3,4]]],{x:[0,4],y:[0,4],xLabel:'x (m)',yLabel:'y (m)',legend:['직선 경로','직각 경로'],square:true});}},
+ spring7:{fields:[['변위',-2,2,1,'m',0.1],['에너지 기준 C',-10,10,0,'J']],calc:([x,c])=>'U='+fmt(5*x*x+c)+' J · Fₓ='+fmt(-10*x)+' N',draw(panel,[x,c]){plot(panel,[samples(81,i=>{let u=-2+i/20;return [u,5*u*u+c];}),[[x,5*x*x+c],[x,5*x*x+c]]],{x:[-2,2],y:[-10,30],xLabel:'변위 (m)',yLabel:'U (J)',legend:['용수철 위치에너지','선택 위치']});}},
+ atomic7:{fields:[['원자 사이 거리',1,3,1.5,'Å',0.05]],calc:([r])=>'U='+fmt((r-2)**2)+' eV · 방사 방향 힘 '+fmt(-2*(r-2))+' eV/Å',draw(panel,[r]){plot(panel,[samples(81,i=>{let x=1+i/40;return [x,(x-2)**2];}),[[r,0],[r,(r-2)**2]]],{x:[1,3],y:[0,1.1],xLabel:'r (Å)',yLabel:'U (eV)',legend:['모형 에너지','선택 위치']});}}
+});
+
 for(const panel of document.querySelectorAll('[data-lab]')){
  const {fields,calc}=labs[panel.dataset.lab];
  const inputs=fields.map(([name,min,max,value,unit,step=1])=>{
@@ -278,7 +299,7 @@ for(const item of questions){
 }
 document.querySelector('#copy').onclick=async()=>{
  const answers=questions.filter(q=>q.querySelector('textarea').value.trim()).map(q=>'Day '+q.dataset.q+' '+q.querySelector('summary').textContent+'\n'+q.querySelector('textarea').value);
- const record=['물리학과 화학 학습 기록','https://hexagonrose.github.io/science-study-notes/','Day 1 100점, Day 2 90점, Day 3 오답 수정 후 100점. Day 4·5·6 수업 제공. 다음 예정은 보존력과 위치에너지.','물리 Day 2 재도전: 5(a) 미분 변수·부호·Jacobian transpose, 5(b) 미응답. Day 1·3 필수 재도전 완료. Day 4·5·6 답안 대기.','화학 Day 1 오답 재도전 정답 확인, Day 2 답안 제출 확인. 두 날 모두 점수 미확인.',...answers,answers.length?'위 풀이를 검토하고 틀린 부분은 먼저 힌트를 줘.':'이번에 첨부할 풀이가 없어. 물리 Day 2 재도전부터 힌트를 줘.','30분 수업, 수능형과 일반물리 유형 혼합, 연구 연결은 배운 범위에서 짧게.'].join('\n\n');
+ const record=['물리학과 화학 학습 기록','https://hexagonrose.github.io/science-study-notes/','Day 1 100점, Day 2 90점, Day 3 오답 수정 후 100점. Day 4·5·6·7 수업 제공. 다음 예정은 주간 복습 이후 역학적 에너지 보존.','물리 Day 2 재도전: 5(a) 미분 변수·부호·Jacobian transpose, 5(b) 미응답. Day 1·3 필수 재도전 완료. Day 4·5·6·7 답안 대기.','화학 Day 1 오답 재도전 정답 확인, Day 2 답안 제출 확인. 두 날 모두 점수 미확인.',...answers,answers.length?'위 풀이를 검토하고 틀린 부분은 먼저 힌트를 줘.':'이번에 첨부할 풀이가 없어. 물리 Day 2 재도전부터 힌트를 줘.','30분 수업, 수능형과 일반물리 유형 혼합, 연구 연결은 배운 범위에서 짧게.'].join('\n\n');
  const msg=document.querySelector('#message'),manual=document.querySelector('#manual');
  try{await navigator.clipboard.writeText(record);manual.hidden=true;msg.textContent='복사됨';}catch{manual.hidden=false;manual.value=record;manual.select();msg.textContent='선택된 기록을 복사해 줘.';}
 };
