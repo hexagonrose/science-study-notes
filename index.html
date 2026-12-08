@@ -25,6 +25,9 @@ article > .contents-link:last-child {margin-top:20px}
 <a href="#physics-review-20261206"><small>12/06 · 선택 복습</small><b>에너지 장부: 중력, 마찰, 운동에너지</b>복습 제공 · 선택 답안 대기</a>
 <a href="#day8"><small>Day 8</small><b>역학적 에너지 보존</b>수업 제공 · 답안 대기</a>
 <a href="#day9"><small>Day 9</small><b>운동량과 충격량</b>수업 제공 · 답안 대기</a>
+<a href="#day10"><small>Day 10</small><b>운동량 보존과 충돌</b>수업 제공 · 답안 대기</a>
+<a href="#day11"><small>Day 11</small><b>질량중심</b>예정</a>
+<a href="#day12"><small>Day 12</small><b>단진동</b>예정</a>
 <a href="#physics-future"><small>이후</small><b>진동, 파동, 고전역학 심화</b>예정</a>
 </nav><p>고전역학 → 전자기학 → 열역학 → 양자역학 → 통계역학 → 고체물리 → 표면물리 → 계산물리(DFT, MD, NEB, MLIP)</p><p>12/05 주간 핵심 복습 제공 · 12/06 가벼운 선택 복습 제공</p></section>
 <section><h2>화학</h2><nav class="days" aria-label="화학 목차"><a href="#chem-day1"><small>Day 1</small><b>물질 분류, 원자와 분자, 몰, 아보가드로 수, 동위원소</b>오답 재도전 정답 확인 · 점수 미확인</a><a href="#chem-day2"><small>Day 2</small><b>화학 반응식, 제한 반응물, 수율, 산화수, 화학 평형</b>답안 제출 확인 · 점수 미확인</a><a href="#chem-future"><small>이후</small><b>화학 장기 학습 계획</b>예정</a></nav></section>
@@ -186,6 +189,21 @@ article > .contents-link:last-child {margin-top:20px}
 <details data-q="9-4"><summary>4 · 중　정지와 반발</summary><p>질량 0.20 kg 공이 수평 방향 +10 m/s로 벽에 접근한다. A에서는 공이 정지하며 접촉 시간 0.10 s, B에서는 −6 m/s로 반발하며 접촉 시간 0.04 s이다. (a) 각각의 충격량, (b) 평균 수평 알짜힘, (c) B와 같은 속도 변화가 0.08 s 동안 일어날 때 평균 알짜힘을 구하라. (d) 평균 힘만으로 최대 힘을 결정할 수 있는지 설명하라. 수평 운동만 분석한다.</p></details>
 <details data-q="9-5"><summary>5 · 상 · 선택　시간에 따라 방향이 변하는 힘</summary><p>질량 m인 입자가 x(0)=v(0)=0에서 출발한다. 0≤t≤T 동안 F(t)=F₀(1−2t/T), F₀&gt;0, T&gt;0이다. (a) J(0→t)와 v(t), (b) 속력이 최대인 시각과 최대 속력, (c) x(T)와 v(T), (d) 전체 충격량이 0이면 변위도 반드시 0인지 이 사례로 설명하라.</p></details>
 <h3>5. 연구 연결 · 5분</h3><p>고정 셀 NVE MD에서 전체 선운동량 P=Σᵢmᵢvᵢ, dP/dt=ΣᵢFᵢ. 외부장이 없고 원자 에너지가 전체 원자의 동일한 평행이동에 불변이면 미소 이동 δa에 대해 δE=Σᵢ∇ᵢE·δa=0이므로 ΣᵢFᵢ=0이다. 따라서 이상적인 연속시간 운동의 P는 보존된다. 개별 원자의 운동량은 변할 수 있다. 실제 MD에서는 수치 오차, 외력, thermostat, 운동량 제거 설정 등을 고려해 해석한다. 전체 운동량은 에너지 보존과 별개의 검증량이며 내일 운동량 보존을 더 자세히 다룬다.</p><p>채점 기록: 답안 대기. 개인 답안 전문은 게시하지 않는다.</p><a class="contents-link" href="#contents">전체 목차</a></article>
+<article id="day10"><time datetime="2026-12-09">Day 10 · 2026.12.09 · 30분</time><h2>운동량 보존과 충돌</h2><a class="contents-link" href="#contents">전체 목차</a>
+<h3>1. 복습 · 3분</h3><p>p=mv, J_net=Δp, W_net=ΔK. 운동량은 벡터, 운동에너지는 스칼라다. 계를 먼저 정하고 외부 충격량을 확인한다.</p>
+<h3>2. 직관적 개념 · 7분</h3><p>계의 전체 운동량 P=Σmᵢvᵢ. 외부 충격량이 0이면 충돌 전후 P가 같다. 내부 힘은 뉴턴 제3법칙에 의해 계 전체에서 상쇄된다. 탄성충돌(elastic collision)은 운동량과 거시적 운동에너지가 모두 보존된다. 비탄성충돌(inelastic collision)에서는 운동에너지 일부가 변형·진동·내부에너지 등으로 전환된다. 완전비탄성충돌(perfectly inelastic collision)은 충돌 후 두 물체가 함께 움직이는 경우다. 전체 에너지는 보존된다.</p><p>A가 B의 왼쪽에서 접근하는 1차원 충돌(u₁&gt;u₂)에서 반발계수(coefficient of restitution) e=(v₂−v₁)/(u₁−u₂). 일반적인 수동 충돌에서 0≤e≤1. e=1은 탄성, e=0은 충돌 직후 상대속도 0이다.</p>
+<div class="lab" data-lab="restitution10"><h4>실험 1. 반발계수와 에너지</h4><p>m₁=2 kg, m₂=3 kg, u₁=5 m/s, u₂=0. 초기 P=10 kg·m/s, K=25 J. 외부 충격량 0.</p></div>
+<h3>3. 수식 유도 · 5분</h3><p>dp₁/dt=F₂→₁+F_ext,1, dp₂/dt=F₁→₂+F_ext,2. 합하면 내부 힘이 상쇄되어 dP/dt=ΣF_ext, ΔP=J_ext. 따라서 외부 충격량이 0이면 m₁u₁+m₂u₂=m₁v₁+m₂v₂.</p><p>탄성충돌에서는 m₁(u₁−v₁)(u₁+v₁)=m₂(v₂−u₂)(v₂+u₂). 운동량 보존식 m₁(u₁−v₁)=m₂(v₂−u₂)와 결합하여 실제 운동량 교환이 있는 경우 u₁−u₂=v₂−v₁을 얻는다. V=(m₁u₁+m₂u₂)/(m₁+m₂)라 두면 반발계수 e에서 v₁=V−m₂e(u₁−u₂)/(m₁+m₂), v₂=V+m₁e(u₁−u₂)/(m₁+m₂). 완전비탄성충돌은 공통 속도 V이다.</p>
+<div class="lab" data-lab="massTransfer10"><h4>실험 2. 탄성충돌과 질량비</h4><p>m₁=1 kg, u₁=4 m/s, u₂=0. B 질량에 따른 두 속도와 B로 전달된 에너지 비율을 확인한다.</p></div>
+<h3>4. 문제 · 10분</h3><p>수능형·일반물리학 교재 유형 자체 제작. 1차원 관성계, 질량 일정, 오른쪽 양의 방향, 수평 외부 충격량 0. 5번 선택.</p>
+<details data-q="10-1"><summary>1 · 하　두 스케이터의 반동</summary><p>정지해 있던 두 스케이터 A(60 kg)와 B(40 kg)가 서로 밀어 떨어진다. A는 −2 m/s로 움직인다. (a) A의 최종 운동량, (b) B의 최종 속도, (c) 전체 운동량 변화와 전체 운동에너지가 처음과 달라질 수 있는 이유를 설명하라.</p></details>
+<details data-q="10-2"><summary>2 · 하　완전비탄성충돌</summary><p>A(2 kg)가 +6 m/s, B(4 kg)가 −1 m/s로 접근하여 충돌 뒤 함께 움직인다. (a) 충돌 전 전체 운동량, (b) 공통 속도, (c) 충돌 전후 전체 운동에너지와 감소량을 구하라.</p></details>
+<details data-q="10-3"><summary>3 · 중　정면 탄성충돌</summary><p>A(1 kg)가 +6 m/s, 그 오른쪽의 B(2 kg)는 정지해 있다. 1차원 탄성충돌 후 (a) 운동량과 운동에너지 보존식을 세우고, (b) 실제 충돌 후 각 속도를 구하라(서로 멀어지는 해를 선택). (c) B가 얻은 운동에너지를 초기 전체 운동에너지의 비율로 표현하라.</p></details>
+<details data-q="10-4"><summary>4 · 중　반발계수와 충격량</summary><p>A(3 kg)는 +4 m/s, 그 오른쪽의 B(1 kg)는 −2 m/s로 접근한다. 반발계수 e=0.5. (a) 두 물체의 충돌 후 속도, (b) 각 물체가 받은 수평 충격량, (c) 충돌 전후 전체 운동에너지 및 감소량을 구하라. (d) 충돌 중 내부 충격량 합을 확인하라.</p></details>
+<details data-q="10-5"><summary>5 · 상 · 선택　상대 운동과 에너지</summary><p>m₁,m₂&gt;0인 두 질점의 충돌 전 속도를 u₁,u₂ (u₁&gt;u₂)라 하자. M=m₁+m₂, V=(m₁u₁+m₂u₂)/M, μ=m₁m₂/M이다. (a) K_i=½MV²+½μ(u₁−u₂)²를 대수적으로 증명하라. (b) 외부 충격량이 0이고 반발계수 e일 때 K_i−K_f를 μ,e,u₁,u₂로 표현하라. (c) 주어진 초기 상태에서 0≤e≤1 범위 내 운동에너지 감소가 최대가 되는 e를 구하고 이유를 설명하라.</p></details>
+<h3>5. 연구 연결 · 5분</h3><p>고정 셀 NVE MD에서 평행이동 불변 에너지와 gradient 힘은 전체 선운동량 보존과 연결된다. 고립된 이원자계 F₁+F₂=0, Δp₁=−Δp₂. 정지한 m₂에 m₁이 정면 탄성충돌할 때 전달 비율 K₂,f/K₁,i=4m₁m₂/(m₁+m₂)²이며 질량이 같을 때 최대다. 실제 결정에서는 여러 원자, 위치에너지, 집단 운동이 관여하므로 단순 모형을 열전도도의 정량 예측에 직접 사용할 수 없다.</p><p>채점 기록: 답안 대기. 개인 답안 전문은 게시하지 않는다.</p><a class="contents-link" href="#contents">전체 목차</a></article>
+<article id="day11"><small>물리학 · Day 11 · 예정</small><h2>질량중심</h2><p>12/10 예정.</p></article>
+<article id="day12"><small>물리학 · Day 12 · 예정</small><h2>단진동</h2><p>12/11 예정.</p></article>
 <article id="physics-future"><a class="contents-link" href="#contents">전체 목차</a><small>물리학 · 이후 · 예정</small><h2>진동, 파동, 고전역학 심화</h2><p>향후 Day 번호와 세부 주제는 실제 진도에 따라 달라질 수 있다.</p><a class="contents-link" href="#contents">전체 목차</a></article>
 <article id="chem-day1"><a class="contents-link" href="#contents">전체 목차</a><small>화학 · Day 1</small><h2>물질 분류, 원자와 분자, 몰, 아보가드로 수, 동위원소</h2><p>오답 재도전 정답 확인 · 점수 미확인</p><a class="contents-link" href="#contents">전체 목차</a></article><article id="chem-day2"><a class="contents-link" href="#contents">전체 목차</a><small>화학 · Day 2</small><h2>화학 반응식, 제한 반응물, 수율, 산화수, 화학 평형</h2><p>답안 제출 확인 · 점수 미확인</p><a class="contents-link" href="#contents">전체 목차</a></article><article id="chem-future"><a class="contents-link" href="#contents">전체 목차</a><h2>화학 장기 학습 계획</h2><p>일반화학, 양자화학, 물리화학, 유기화학, 무기화학, 분석화학, 전기화학, 표면·고체·재료화학, 계산화학</p><p>후속 수업은 원문과 채점 결과가 확인되면 추가한다.</p><a class="contents-link" href="#contents">전체 목차</a></article>
 <footer><h3>다음 채팅에서 이어가기</h3><p>풀이는 이 브라우저에 자동 저장된다. 학습 기록을 복사해 공부하던 채팅에 붙여 넣으면 작성한 답에 이어 힌트를 받을 수 있다.</p><button id="copy">학습 기록 복사</button> <span id="message" role="status"></span><textarea hidden id="manual" aria-label="수동 복사용 학습 기록"></textarea><p><a href="https://openstax.org/books/university-physics-volume-1/pages/5-7-drawing-free-body-diagrams">OpenStax · 자유물체도</a>　<a href="https://openstax.org/books/university-physics-volume-1/pages/6-2-friction">OpenStax · 마찰</a></p></footer></main>
@@ -344,6 +362,10 @@ Object.assign(labs,{
  impulse9:{fields:[['접촉 시간',0.1,1.2,0.4,'s',0.1]],calc:([t])=>'충격량 +12 N·s · 평균 알짜힘 +'+fmt(12/t)+' N',draw(panel,[t]){plot(panel,[[[0,0],[0,12/t],[t,12/t],[t,0],[1.2,0]]],{x:[0,1.2],y:[0,125],xLabel:'시간 (s)',yLabel:'알짜힘 (N)',legend:['같은 넓이 12 N·s']});}}
 });
 
+Object.assign(labs,{
+ restitution10:{fields:[['반발계수 e',0,1,0.5,'',0.05]],calc:([e])=>'v₁ = '+fmt(2-3*e)+' m/s · v₂ = '+fmt(2+2*e)+' m/s · P = 10 kg·m/s · 최종 K = '+fmt(10+15*e*e)+' J · K 감소량 = '+fmt(15*(1-e*e))+' J',draw(panel,[e]){plot(panel,[samples(101,i=>[i/100,10+15*(i/100)**2]),[[e,0],[e,10+15*e*e]],[[0,25],[1,25]]],{x:[0,1],y:[0,27],xLabel:'반발계수 e',yLabel:'운동에너지 (J)',legend:['충돌 후 K','현재 e','초기 K']});}},
+ massTransfer10:{fields:[['B 질량',0.2,8,2,'kg',0.2]],calc:([m])=>{const a=4*(1-m)/(1+m),b=8/(1+m),f=4*m/(1+m)**2;return 'v₁ = '+fmt(a)+' m/s · v₂ = '+fmt(b)+' m/s · B가 받은 운동에너지 '+fmt(8*f)+' J · 전달 비율 '+fmt(100*f)+'%';},draw(panel,[m]){plot(panel,[samples(101,i=>{const r=0.2+7.8*i/100;return [r,100*4*r/(1+r)**2];}),[[m,0],[m,100*4*m/(1+m)**2]]],{x:[0.2,8],y:[0,105],xLabel:'질량비 m₂/m₁',yLabel:'전달 비율 (%)',legend:['전달 비율','현재 질량비']});}}
+});
 for(const panel of document.querySelectorAll('[data-lab]')){
  const {fields,calc}=labs[panel.dataset.lab];
  const inputs=fields.map(([name,min,max,value,unit,step=1])=>{
@@ -368,7 +390,7 @@ for(const item of questions){
 }
 document.querySelector('#copy').onclick=async()=>{
  const answers=questions.filter(q=>q.querySelector('textarea').value.trim()).map(q=>'Day '+q.dataset.q+' '+q.querySelector('summary').textContent+'\n'+q.querySelector('textarea').value);
- const record=['물리학과 화학 학습 기록','https://hexagonrose.github.io/science-study-notes/','Day 1 100점, Day 2 90점, Day 3 오답 수정 후 100점. Day 4·5·6·7·8·9 수업 제공. 12/05 주간 복습 1 제공 · 답안 대기. 12/06 선택 복습 제공 · 답안 선택 제출. 다음 예정은 12/09 운동량 보존과 충돌.','물리 Day 2 재도전: 5(a) 미분 변수·부호·Jacobian transpose, 5(b) 미응답. Day 1·3 필수 재도전 완료. Day 4·5·6·7·8·9 답안 대기.','화학 Day 1 오답 재도전 정답 확인, Day 2 답안 제출 확인. 두 날 모두 점수 미확인.',...answers,answers.length?'위 풀이를 검토하고 틀린 부분은 먼저 힌트를 줘.':'이번에 첨부할 풀이가 없어. 물리 Day 2 재도전부터 힌트를 줘.','30분 수업, 수능형과 일반물리 유형 혼합, 연구 연결은 배운 범위에서 짧게.'].join('\n\n');
+ const record=['물리학과 화학 학습 기록','https://hexagonrose.github.io/science-study-notes/','Day 1 100점, Day 2 90점, Day 3 오답 수정 후 100점. Day 4·5·6·7·8·9·10 수업 제공. 12/05 주간 복습 1 제공 · 답안 대기. 12/06 선택 복습 제공 · 답안 선택 제출. 다음 예정은 12/10 질량중심.','물리 Day 2 재도전: 5(a) 미분 변수·부호·Jacobian transpose, 5(b) 미응답. Day 1·3 필수 재도전 완료. Day 4·5·6·7·8·9·10 답안 대기.','화학 Day 1 오답 재도전 정답 확인, Day 2 답안 제출 확인. 두 날 모두 점수 미확인.',...answers,answers.length?'위 풀이를 검토하고 틀린 부분은 먼저 힌트를 줘.':'이번에 첨부할 풀이가 없어. 물리 Day 2 재도전부터 힌트를 줘.','30분 수업, 수능형과 일반물리 유형 혼합, 연구 연결은 배운 범위에서 짧게.'].join('\n\n');
  const msg=document.querySelector('#message'),manual=document.querySelector('#manual');
  try{await navigator.clipboard.writeText(record);manual.hidden=true;msg.textContent='복사됨';}catch{manual.hidden=false;manual.value=record;manual.select();msg.textContent='선택된 기록을 복사해 줘.';}
 };
