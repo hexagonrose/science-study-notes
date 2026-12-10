@@ -27,7 +27,7 @@ article > .contents-link:last-child {margin-top:20px}
 <a href="#day9"><small>Day 9</small><b>운동량과 충격량</b>수업 제공 · 답안 대기</a>
 <a href="#day10"><small>Day 10</small><b>운동량 보존과 충돌</b>수업 제공 · 답안 대기</a>
 <a href="#day11"><small>Day 11</small><b>질량중심</b>수업 제공 · 답안 대기</a>
-<a href="#day12"><small>Day 12</small><b>단진동</b>예정</a>
+<a href="#day12"><small>Day 12</small><b>단진동</b>수업 제공 · 답안 대기</a>
 <a href="#physics-future"><small>이후</small><b>진동, 파동, 고전역학 심화</b>예정</a>
 </nav><p>고전역학 → 전자기학 → 열역학 → 양자역학 → 통계역학 → 고체물리 → 표면물리 → 계산물리(DFT, MD, NEB, MLIP)</p><p>12/05 주간 핵심 복습 제공 · 12/06 가벼운 선택 복습 제공</p></section>
 <section><h2>화학</h2><nav class="days" aria-label="화학 목차"><a href="#chem-day1"><small>Day 1</small><b>물질 분류, 원자와 분자, 몰, 아보가드로 수, 동위원소</b>오답 재도전 정답 확인 · 점수 미확인</a><a href="#chem-day2"><small>Day 2</small><b>화학 반응식, 제한 반응물, 수율, 산화수, 화학 평형</b>답안 제출 확인 · 점수 미확인</a><a href="#chem-future"><small>이후</small><b>화학 장기 학습 계획</b>예정</a></nav></section>
@@ -217,7 +217,22 @@ article > .contents-link:last-child {margin-top:20px}
 <details data-q="11-4"><summary>4 · [중] 2차원 질량중심 운동</summary><p>A(1 kg), B(2 kg), C(3 kg)의 초기 위치는 각각 (0,0), (3,0), (0,4) m이며 모두 정지해 있다. 이후 계의 전체 외력이 (12,−6) N으로 2 s 동안 일정하다. (a) 초기 질량중심 위치를 구하라. (b) 질량중심 가속도 벡터를 구하라. (c) 2 s 후 질량중심의 위치와 전체 운동량을 구하라. 내부 힘의 상세한 형태는 모른다.</p></details>
 <details data-q="11-5"><summary>5 · [상] N입자계 운동에너지 분해 (선택)</summary><p>질량이 양수인 N개 입자의 질량중심 속도를 V, 상대속도를 wᵢ = vᵢ−V라 하자. (a) Σmᵢwᵢ = 0을 증명하라. (b) K = Σ½mᵢ|vᵢ|² = ½M|V|² + Σ½mᵢ|wᵢ|²임을 내적 전개로 증명하라. (c) 전체 운동량이 주어졌을 때 K의 최소값과 등호 조건을 구하라. (d) 모든 입자의 속도에서 V를 빼면 운동량과 운동에너지가 각각 어떻게 달라지는지 설명하라.</p></details>
 <h3>5. 연구 연결 (5분)</h3><p>MD에서 전체 운동량이 0이 아니면 계 전체의 병진 운동이 존재한다. V = Σmᵢvᵢ/M을 구해 모든 속도에 vᵢ′ = vᵢ−V를 적용하면 질량중심 운동을 제거할 수 있다. 질량 가중 평균을 빼는 것이며 산술평균과 일반적으로 다르다. 상대속도 vᵢ−vⱼ와 위치는 변하지 않는다. 자유로운 3차원 계에서는 병진 자유도 3개가 줄어든다. 실제 온도 계산은 제약조건, 자유도, thermostat 설정을 확인해야 한다. 주기경계에서 연속적인 질량중심 궤적은 unwrapped 좌표를 사용하며 유한 분자는 일관되게 복원한다. 외부 구동이나 실제 유동에서는 무조건 운동량을 제거하면 물리적 운동을 지울 수 있다.</p><p>다음 수업: Day 12 단진동. Hessian과 정상모드는 선수 개념을 갖춘 후 다룬다.</p><a class="contents-link" href="#contents">전체 목차</a></article>
-<article id="day12"><small>물리학 · Day 12 · 예정</small><h2>단진동</h2><p>12/11 예정.</p></article>
+<article id="day12"><a class="contents-link" href="#contents">전체 목차</a><time datetime="2026-12-11">Day 12 · 2026.12.11 · 30분</time><h2>단진동 (Simple harmonic motion)</h2>
+<p class="status">Day 1·3 최종 100점, Day 2 90점 및 5(a),(b) 재도전 대기. Day 4~11의 채점 결과는 확인되지 않았다.</p>
+<h3>1. 복습 · 3분</h3><p>F=ma, F=−dU/dx, E=K+U. 힘이 0인 평형점에서도 속력은 0일 필요가 없다. 질량중심과 상대 운동을 구별했던 Day 11도 기억하자.</p>
+<h3>2. 직관 · 7분</h3><p>마찰 없는 수평 용수철에서 x는 평형 위치로부터의 변위다. 복원력 F=−kx (k&gt;0)는 항상 평형점 쪽으로 향하며 크기는 변위에 비례한다. 이 조건의 운동을 단진동이라 한다. 진폭 A(m), 각진동수 ω(rad/s), 주기 T(s), 진동수 f(Hz), 초기 위상 φ(rad)를 구별한다. x=A cos(ωt+φ), T=2π/ω, f=1/T. 진폭을 늘려도 이상적인 선형 용수철의 주기는 변하지 않는다.</p>
+<p>오른쪽 전환점에서는 v=0, a&lt;0; 평형점을 왼쪽으로 통과할 때 v=−Aω, a=0; 왼쪽 전환점에서는 v=0, a&gt;0. 위치와 가속도는 반대 위상이다. 속도는 위치와 90° 위상차를 갖는다.</p>
+<div class="lab" data-lab="shm12"><h4>실험 1. 질량·강성·진폭과 주기</h4><p>마찰 없음, 양의 최대 변위에서 정지 출발. 실제 시간 0~8초의 위치를 표시한다.</p></div>
+<h3>3. 수식 유도 · 5분</h3><p>m d²x/dt²=−kx이므로 x″+ω²x=0, ω=√(k/m). x=A cos(ωt+φ)를 두 번 미분하면 v=−Aω sin(ωt+φ), a=−Aω² cos(ωt+φ)=−ω²x. 운동방정식을 만족하려면 ω²=k/m. x(0)=x₀, v(0)=v₀이면 x=x₀ cos(ωt)+(v₀/ω)sin(ωt). A=√(x₀²+(v₀/ω)²).</p>
+<p>K=½mv²=½kA² sin²(ωt+φ), U=½kx²=½kA² cos²(ωt+φ), E=½kA². 최대 속력 Aω, 최대 가속도 크기 Aω². K와 U는 각각 반 주기마다 반복한다.</p>
+<div class="lab" data-lab="shmEnergy12"><h4>실험 2. 위상과 에너지 교환</h4><p>m=1 kg, k=4 N/m, A=0.5 m, φ=0. 위상을 바꾸며 위치, 속도, 가속도, 에너지의 관계를 확인한다.</p></div>
+<h3>4. 문제 · 10분</h3><p>모두 수능형·일반물리학 교재 유형의 자체 제작 문제. 관성계, 이상적인 질량 없는 선형 용수철, 마찰 없음, x는 평형점 기준, SI 단위. 정답 미공개.</p>
+<details data-q="12-1"><summary>1 · [하] 주기와 질량</summary><p>m=2 kg, k=50 N/m. (a) ω, T, f를 구하시오. (b) 질량을 4배로 바꿀 때 T의 비율을 구하시오. (c) 질량을 그대로 두고 진폭만 두 배로 하면 T는 어떻게 변하는가?</p></details>
+<details data-q="12-2"><summary>2 · [하] 변위와 운동 상태</summary><p>m=1 kg, k=16 N/m인 물체를 x=+0.20 m에서 정지 출발시킨다. (a) 초기 힘과 가속도 (b) 최대 속력과 최대 가속도 크기 (c) 처음 평형점을 통과할 때 속도의 부호를 구하시오.</p></details>
+<details data-q="12-3"><summary>3 · [중] 초기조건과 위상</summary><p>m=1 kg, k=9 N/m, x(0)=0.30 m, v(0)=−1.20 m/s. (a) x(t)를 cos와 sin의 합으로 구하시오. (b) 진폭을 구하시오. (c) 처음 x=0에 도달하는 양의 시간과 그때의 속도를 구하시오.</p></details>
+<details data-q="12-4"><summary>4 · [중] 에너지와 전환점</summary><p>m=2 kg, k=32 N/m, A=0.50 m. (a) 전체 에너지 (b) x=+0.30 m에서 K, U 및 속력 (c) K=U인 모든 위치 (d) x=+0.30 m에서 속도의 부호까지 에너지만으로 결정할 수 있는지 설명하시오.</p></details>
+<details data-q="12-5"><summary>5 · [상] 이원자 진동 (선택)</summary><p>자유로운 두 질점 m₁,m₂를 자연 길이 ℓ₀, 강성 k인 이상적인 용수철로 연결한다. x₂&gt;x₁인 1차원 작은 진동, 외력 없음. q=x₂−x₁−ℓ₀. (a) 각 입자의 힘과 운동방정식을 쓰시오. (b) q의 운동방정식을 유도하시오. (c) 환산질량 μ=m₁m₂/(m₁+m₂)를 이용하여 상대 진동의 각진동수를 표현하시오. (d) m₁=m₂=m일 때 한쪽을 고정한 용수철 진동과 각진동수 비를 비교하시오.</p></details>
+<h3>5. 연구 연결 · 5분</h3><p>안정한 1차원 에너지 최솟값 x₀ 근방에서 q=x−x₀에 대해 U≈U₀+½k_eff q² (k_eff&gt;0)로 근사할 수 있다(양의 이차 곡률 가정). F≈−k_eff q, ω≈√(k_eff/m). 같은 결합 강성에서 질량이 4배면 주기는 2배다. 원자 사이 실제 퍼텐셜은 큰 변위에서 비조화적일 수 있다. 이 관계는 원자 진동과 MD timestep 선택의 출발점이며 다차원 Hessian·정상모드·INM은 이후로 미룬다. 다음 주 감쇠진동, 강제진동과 공명, 결합 진동 순으로 진행한다. 주말은 기존 문제 복습.</p><p>채점 기록: 답안 대기. 개인 답안 전문은 게시하지 않는다.</p><a class="contents-link" href="#contents">전체 목차</a></article>
 <article id="physics-future"><a class="contents-link" href="#contents">전체 목차</a><small>물리학 · 이후 · 예정</small><h2>진동, 파동, 고전역학 심화</h2><p>향후 Day 번호와 세부 주제는 실제 진도에 따라 달라질 수 있다.</p><a class="contents-link" href="#contents">전체 목차</a></article>
 <article id="chem-day1"><a class="contents-link" href="#contents">전체 목차</a><small>화학 · Day 1</small><h2>물질 분류, 원자와 분자, 몰, 아보가드로 수, 동위원소</h2><p>오답 재도전 정답 확인 · 점수 미확인</p><a class="contents-link" href="#contents">전체 목차</a></article><article id="chem-day2"><a class="contents-link" href="#contents">전체 목차</a><small>화학 · Day 2</small><h2>화학 반응식, 제한 반응물, 수율, 산화수, 화학 평형</h2><p>답안 제출 확인 · 점수 미확인</p><a class="contents-link" href="#contents">전체 목차</a></article><article id="chem-future"><a class="contents-link" href="#contents">전체 목차</a><h2>화학 장기 학습 계획</h2><p>일반화학, 양자화학, 물리화학, 유기화학, 무기화학, 분석화학, 전기화학, 표면·고체·재료화학, 계산화학</p><p>후속 수업은 원문과 채점 결과가 확인되면 추가한다.</p><a class="contents-link" href="#contents">전체 목차</a></article>
 <footer><h3>다음 채팅에서 이어가기</h3><p>풀이는 이 브라우저에 자동 저장된다. 학습 기록을 복사해 공부하던 채팅에 붙여 넣으면 작성한 답에 이어 힌트를 받을 수 있다.</p><button id="copy">학습 기록 복사</button> <span id="message" role="status"></span><textarea hidden id="manual" aria-label="수동 복사용 학습 기록"></textarea><p><a href="https://openstax.org/books/university-physics-volume-1/pages/5-7-drawing-free-body-diagrams">OpenStax · 자유물체도</a>　<a href="https://openstax.org/books/university-physics-volume-1/pages/6-2-friction">OpenStax · 마찰</a></p></footer></main>
@@ -384,6 +399,12 @@ Object.assign(labs,{
  comPosition11:{fields:[['B 질량',1,10,4,'kg',0.5]],calc:([b])=>{const R=6*b/(2+b);return '질량중심 '+fmt(R)+' m · A까지 '+fmt(R)+' m · B까지 '+fmt(6-R)+' m';},draw(panel,[b]){const R=6*b/(2+b);plot(panel,[[[0,0],[6,0]],[[R,-0.55],[R,0.55]]],{x:[-0.5,6.5],y:[-1,1],xLabel:'x (m) · A = 0, B = 6',yLabel:'개념도',legend:['A–B 사이','질량중심']});}},
  comVelocity11:{fields:[['A 속도',-6,6,4,'m/s',0.5],['B 속도',-6,6,-1,'m/s',0.5]],calc:([a,b])=>{const V=(2*a+3*b)/5;return 'P = '+fmt(2*a+3*b)+' kg·m/s · V = '+fmt(V)+' m/s · 상대속도 w₁ = '+fmt(a-V)+', w₂ = '+fmt(b-V)+' m/s';},draw(panel,[a,b]){const V=(2*a+3*b)/5;plot(panel,[[[0,1],[a,1]],[[0,0],[b,0]],[[0,-1],[V,-1]]],{x:[-6.5,6.5],y:[-1.5,1.5],xLabel:'속도 (m/s)',yLabel:'A / B / COM',legend:['A 속도','B 속도','질량중심 속도'],arrows:[0,1,2]});}}
 });
+
+Object.assign(labs,{
+ shm12:{fields:[['질량',0.5,4,1,'kg',0.5],['강성',1,16,4,'N/m'],['진폭',0.1,0.8,0.4,'m',0.1]],calc:([m,k,A])=>{const w=Math.sqrt(k/m);return 'ω = '+fmt(w)+' rad/s · T = '+fmt(2*Math.PI/w)+' s · f = '+fmt(w/(2*Math.PI))+' Hz · 최대 속력 '+fmt(A*w)+' m/s';},draw(panel,[m,k,A]){const w=Math.sqrt(k/m);plot(panel,[samples(321,i=>{const t=i/40;return [t,A*Math.cos(w*t)];})],{x:[0,8],y:[-0.85,0.85],xLabel:'시간 (s)',yLabel:'변위 (m)',legend:['x(t)']});}},
+ shmEnergy12:{fields:[['위상',0,360,45,'°',5]],calc:([d])=>{const p=radians(d),x=0.5*Math.cos(p),v=-Math.sin(p),a=-2*Math.cos(p);return 'x = '+fmt(x)+' m · v = '+fmt(v)+' m/s · a = '+fmt(a)+' m/s² · K = '+fmt(v*v/2)+' J · U = '+fmt(2*x*x)+' J · E = 0.5 J';},draw(panel,[d]){plot(panel,[samples(181,i=>[2*i,0.5*Math.sin(radians(2*i))**2]),samples(181,i=>[2*i,0.5*Math.cos(radians(2*i))**2]),[[d,0],[d,0.5]]],{x:[0,360],y:[0,0.55],xLabel:'위상 (°)',yLabel:'에너지 (J)',legend:['K','U','현재 위상']});}}
+});
+
 for(const panel of document.querySelectorAll('[data-lab]')){
  const {fields,calc}=labs[panel.dataset.lab];
  const inputs=fields.map(([name,min,max,value,unit,step=1])=>{
@@ -408,7 +429,7 @@ for(const item of questions){
 }
 document.querySelector('#copy').onclick=async()=>{
  const answers=questions.filter(q=>q.querySelector('textarea').value.trim()).map(q=>'Day '+q.dataset.q+' '+q.querySelector('summary').textContent+'\n'+q.querySelector('textarea').value);
- const record=['물리학과 화학 학습 기록','https://hexagonrose.github.io/science-study-notes/','Day 1 100점, Day 2 90점, Day 3 오답 수정 후 100점. Day 4·5·6·7·8·9·10·11 수업 제공. 12/05 주간 복습 1 제공 · 답안 대기. 12/06 선택 복습 제공 · 답안 선택 제출. 다음 예정은 12/11 단진동.','물리 Day 2 재도전: 5(a) 미분 변수·부호·Jacobian transpose, 5(b) 미응답. Day 1·3 필수 재도전 완료. Day 4·5·6·7·8·9·10·11 답안 대기.','화학 Day 1 오답 재도전 정답 확인, Day 2 답안 제출 확인. 두 날 모두 점수 미확인.',...answers,answers.length?'위 풀이를 검토하고 틀린 부분은 먼저 힌트를 줘.':'이번에 첨부할 풀이가 없어. 물리 Day 2 재도전부터 힌트를 줘.','30분 수업, 수능형과 일반물리 유형 혼합, 연구 연결은 배운 범위에서 짧게.'].join('\n\n');
+ const record=['물리학과 화학 학습 기록','https://hexagonrose.github.io/science-study-notes/','Day 1 100점, Day 2 90점, Day 3 오답 수정 후 100점. Day 4·5·6·7·8·9·10·11·12 수업 제공. 12/05 주간 복습 1 제공 · 답안 대기. 12/06 선택 복습 제공 · 답안 선택 제출. 다음 예정은 12/12 주간 복습, 12/14 감쇠진동.','물리 Day 2 재도전: 5(a) 미분 변수·부호·Jacobian transpose, 5(b) 미응답. Day 1·3 필수 재도전 완료. Day 4·5·6·7·8·9·10·11·12 답안 대기.','화학 Day 1 오답 재도전 정답 확인, Day 2 답안 제출 확인. 두 날 모두 점수 미확인.',...answers,answers.length?'위 풀이를 검토하고 틀린 부분은 먼저 힌트를 줘.':'이번에 첨부할 풀이가 없어. 물리 Day 2 재도전부터 힌트를 줘.','30분 수업, 수능형과 일반물리 유형 혼합, 연구 연결은 배운 범위에서 짧게.'].join('\n\n');
  const msg=document.querySelector('#message'),manual=document.querySelector('#manual');
  try{await navigator.clipboard.writeText(record);manual.hidden=true;msg.textContent='복사됨';}catch{manual.hidden=false;manual.value=record;manual.select();msg.textContent='선택된 기록을 복사해 줘.';}
 };
