@@ -28,6 +28,7 @@ article > .contents-link:last-child {margin-top:20px}
 <a href="#day10"><small>Day 10</small><b>운동량 보존과 충돌</b>수업 제공 · 답안 대기</a>
 <a href="#day11"><small>Day 11</small><b>질량중심</b>수업 제공 · 답안 대기</a>
 <a href="#day12"><small>Day 12</small><b>단진동</b>수업 제공 · 답안 대기</a>
+<a href="#physics-review-20261212"><small>12/12 · 주간 복습 2</small><b>운동량, 질량중심, 단진동</b>복습 제공 · 답안 대기</a>
 <a href="#physics-future"><small>이후</small><b>진동, 파동, 고전역학 심화</b>예정</a>
 </nav><p>고전역학 → 전자기학 → 열역학 → 양자역학 → 통계역학 → 고체물리 → 표면물리 → 계산물리(DFT, MD, NEB, MLIP)</p><p>12/05 주간 핵심 복습 제공 · 12/06 가벼운 선택 복습 제공</p></section>
 <section><h2>화학</h2><nav class="days" aria-label="화학 목차"><a href="#chem-day1"><small>Day 1</small><b>물질 분류, 원자와 분자, 몰, 아보가드로 수, 동위원소</b>오답 재도전 정답 확인 · 점수 미확인</a><a href="#chem-day2"><small>Day 2</small><b>화학 반응식, 제한 반응물, 수율, 산화수, 화학 평형</b>답안 제출 확인 · 점수 미확인</a><a href="#chem-future"><small>이후</small><b>화학 장기 학습 계획</b>예정</a></nav></section>
@@ -233,6 +234,20 @@ article > .contents-link:last-child {margin-top:20px}
 <details data-q="12-4"><summary>4 · [중] 에너지와 전환점</summary><p>m=2 kg, k=32 N/m, A=0.50 m. (a) 전체 에너지 (b) x=+0.30 m에서 K, U 및 속력 (c) K=U인 모든 위치 (d) x=+0.30 m에서 속도의 부호까지 에너지만으로 결정할 수 있는지 설명하시오.</p></details>
 <details data-q="12-5"><summary>5 · [상] 이원자 진동 (선택)</summary><p>자유로운 두 질점 m₁,m₂를 자연 길이 ℓ₀, 강성 k인 이상적인 용수철로 연결한다. x₂&gt;x₁인 1차원 작은 진동, 외력 없음. q=x₂−x₁−ℓ₀. (a) 각 입자의 힘과 운동방정식을 쓰시오. (b) q의 운동방정식을 유도하시오. (c) 환산질량 μ=m₁m₂/(m₁+m₂)를 이용하여 상대 진동의 각진동수를 표현하시오. (d) m₁=m₂=m일 때 한쪽을 고정한 용수철 진동과 각진동수 비를 비교하시오.</p></details>
 <h3>5. 연구 연결 · 5분</h3><p>안정한 1차원 에너지 최솟값 x₀ 근방에서 q=x−x₀에 대해 U≈U₀+½k_eff q² (k_eff&gt;0)로 근사할 수 있다(양의 이차 곡률 가정). F≈−k_eff q, ω≈√(k_eff/m). 같은 결합 강성에서 질량이 4배면 주기는 2배다. 원자 사이 실제 퍼텐셜은 큰 변위에서 비조화적일 수 있다. 이 관계는 원자 진동과 MD timestep 선택의 출발점이며 다차원 Hessian·정상모드·INM은 이후로 미룬다. 다음 주 감쇠진동, 강제진동과 공명, 결합 진동 순으로 진행한다. 주말은 기존 문제 복습.</p><p>채점 기록: 답안 대기. 개인 답안 전문은 게시하지 않는다.</p><a class="contents-link" href="#contents">전체 목차</a></article>
+<article id="physics-review-20261212"><a class="contents-link" href="#contents">전체 목차</a><time datetime="2026-12-12">물리학 · 2026.12.12 · 토요일 · 30분</time><h2>주간 복습 2 — 운동량, 질량중심, 단진동</h2>
+<p class="status">복습 제공 · 답안 대기. Day 1~3 채점 기록 유지, Day 4~12 답안 미확인. Day 2의 5(a), 5(b)는 재도전 대상. 브라우저에 저장된 미제출 답안은 확인할 수 없다.</p>
+<h3>1. 복습 · 3분</h3><p>J_net = Δp, W_net = ΔK, ΔP = J_ext, V_CM = P/M, ω = √(k/m). 운동량은 벡터, 운동에너지는 스칼라다. 외부 충격량이 0이면 계의 전체 운동량은 보존되지만 거시적 운동에너지까지 보존될 필요는 없다.</p>
+<h3>2. 직관 · 7분</h3><p>질량중심 기준계에서는 모든 입자의 속도에서 질량중심 속도를 뺀다. 계 전체의 병진 운동이 제거되어도 상대속도는 그대로다. 예: 2 kg과 3 kg의 물체가 각각 +3, −2 m/s로 움직이면 전체 운동량은 0이지만 전체 운동에너지는 15 J다. 이상적인 단진동의 평형점에서는 힘이 0이지만 속력이 최대이며, 전환점에서는 속력이 0이지만 힘의 크기는 최대다.</p>
+<div class="lab" data-lab="reviewBoost1212"><h4>실험 · 기준계를 바꾸면 운동량과 운동에너지는?</h4><p>2 kg과 3 kg의 물체가 +3, −2 m/s로 움직인다. 양쪽 속도에 동일한 u를 더한 상태를 비교한다.</p></div>
+<h3>3. 유도 · 5분</h3><p>vᵢ = V_CM + wᵢ, Σmᵢwᵢ = 0. K = ½Σmᵢ|V_CM+wᵢ|²를 전개하면 교차항 V_CM·Σmᵢwᵢ = 0이므로 K = ½M|V_CM|² + ½Σmᵢ|wᵢ|². 외부 충격량이 0인 충돌에서 첫 항은 일정하지만 두 번째 항은 변할 수 있다. 단진동은 mẍ = −kx, E = ½mv²+½kx²로 표현한다.</p>
+<h3>4. 문제 · 10분</h3><p>모든 문제는 수능형·일반물리학 유형의 자체 제작 문제. 1차원 관성계, 일정한 질량, +x 방향을 양으로 한다. 1~4번 기본, 5번 선택. 정답 미공개.</p>
+<details data-q="review-20261212-1"><summary>1 · 하　운동량과 에너지의 변화</summary><p>2 kg 물체의 속도가 +3 m/s에서 −1 m/s로 변한다. (a) 알짜 충격량, (b) 알짜힘이 한 일, (c) 두 물리량의 단위와 벡터/스칼라 여부를 구분하라.</p></details>
+<details data-q="review-20261212-2"><summary>2 · 하　질량중심 기준계</summary><p>A(1 kg), B(3 kg)의 속도가 각각 +4, −2 m/s다. (a) 전체 운동량과 질량중심 속도, (b) 질량중심 기준계에서 두 물체의 속도, (c) 그 기준계의 전체 운동량을 구하라.</p></details>
+<details data-q="review-20261212-3"><summary>3 · 중　완전비탄성충돌과 에너지</summary><p>A(2 kg)가 +5 m/s, 그 오른쪽 B(1 kg)가 −1 m/s로 접근해 붙는다. 수평 외부 충격량은 0. (a) 공통 속도, (b) 충돌 전후 전체 운동에너지와 감소량, (c) 운동량 보존과 운동에너지 감소가 양립하는 이유를 설명하라.</p></details>
+<details data-q="review-20261212-4"><summary>4 · 중　단진동의 초기조건과 에너지</summary><p>마찰 없는 수평면의 이상적인 용수철 진동자 m=1 kg, k=16 N/m, x(0)=+0.15 m, v(0)=+0.80 m/s. (a) 각진동수와 위치 함수, (b) 진폭과 전체 역학적 에너지, (c) 처음 평형점에 도달할 때 속도의 부호와 크기를 구하라.</p></details>
+<details data-q="review-20261212-5"><summary>5 · 상 · 선택　두 입자의 상대 진동</summary><p>자유롭게 움직이는 질량 m₁=2 kg, m₂=6 kg의 두 입자가 자연 길이 ℓ₀, 강성 k=24 N/m인 이상적 용수철로 연결되어 있다. x₂&gt;x₁, q=x₂−x₁−ℓ₀, 외력·마찰 없음. (a) 각 입자의 힘과 q의 운동방정식을 유도하라. (b) 상대 진동의 각진동수와 주기를 구하라. (c) 질량중심이 처음 정지하고 모든 입자에 동일한 속도 +1 m/s를 더해 시작한다면 질량중심 운동과 상대 진동 주기는 각각 어떻게 달라지는가?</p></details>
+<h3>5. 연구 연결 · 5분</h3><p>MD에서 K_total = ½M|V_CM|² + K_rel. 모든 원자의 속도에서 V_CM을 빼면 상대속도는 유지되고 전체 운동량은 0이 된다. 단, 운동에너지는 ½M|V_CM|²만큼 감소하므로 실행 중 운동량 제거는 원래 실험실 기준계의 에너지 보존과 구분해야 한다. NVE 검증에서는 전체 에너지와 전체 운동량을 각각 점검한다. 단일 조화진동자의 Verlet 안정 조건은 0 &lt; ωΔt &lt; 2이며, 정확도는 별도의 문제다. 다차원 Hessian과 정상모드, INM은 아직 다루지 않는다.</p>
+<p>밀린 문제부터 풀고 싶다면 <a href="#day9">Day 9</a> 1번, <a href="#day10">Day 10</a> 2번, <a href="#day12">Day 12</a> 3번으로 오늘 문제를 대체해도 좋다. <a href="#day2">Day 2</a> 5(a), 5(b)는 별도 재도전 대상이다. 다음 정규 진도는 Day 13 감쇠진동(12/14 예정).</p><a class="contents-link" href="#contents">전체 목차</a></article>
 <article id="physics-future"><a class="contents-link" href="#contents">전체 목차</a><small>물리학 · 이후 · 예정</small><h2>진동, 파동, 고전역학 심화</h2><p>향후 Day 번호와 세부 주제는 실제 진도에 따라 달라질 수 있다.</p><a class="contents-link" href="#contents">전체 목차</a></article>
 <article id="chem-day1"><a class="contents-link" href="#contents">전체 목차</a><small>화학 · Day 1</small><h2>물질 분류, 원자와 분자, 몰, 아보가드로 수, 동위원소</h2><p>오답 재도전 정답 확인 · 점수 미확인</p><a class="contents-link" href="#contents">전체 목차</a></article><article id="chem-day2"><a class="contents-link" href="#contents">전체 목차</a><small>화학 · Day 2</small><h2>화학 반응식, 제한 반응물, 수율, 산화수, 화학 평형</h2><p>답안 제출 확인 · 점수 미확인</p><a class="contents-link" href="#contents">전체 목차</a></article><article id="chem-future"><a class="contents-link" href="#contents">전체 목차</a><h2>화학 장기 학습 계획</h2><p>일반화학, 양자화학, 물리화학, 유기화학, 무기화학, 분석화학, 전기화학, 표면·고체·재료화학, 계산화학</p><p>후속 수업은 원문과 채점 결과가 확인되면 추가한다.</p><a class="contents-link" href="#contents">전체 목차</a></article>
 <footer><h3>다음 채팅에서 이어가기</h3><p>풀이는 이 브라우저에 자동 저장된다. 학습 기록을 복사해 공부하던 채팅에 붙여 넣으면 작성한 답에 이어 힌트를 받을 수 있다.</p><button id="copy">학습 기록 복사</button> <span id="message" role="status"></span><textarea hidden id="manual" aria-label="수동 복사용 학습 기록"></textarea><p><a href="https://openstax.org/books/university-physics-volume-1/pages/5-7-drawing-free-body-diagrams">OpenStax · 자유물체도</a>　<a href="https://openstax.org/books/university-physics-volume-1/pages/6-2-friction">OpenStax · 마찰</a></p></footer></main>
@@ -405,6 +420,8 @@ Object.assign(labs,{
  shmEnergy12:{fields:[['위상',0,360,45,'°',5]],calc:([d])=>{const p=radians(d),x=0.5*Math.cos(p),v=-Math.sin(p),a=-2*Math.cos(p);return 'x = '+fmt(x)+' m · v = '+fmt(v)+' m/s · a = '+fmt(a)+' m/s² · K = '+fmt(v*v/2)+' J · U = '+fmt(2*x*x)+' J · E = 0.5 J';},draw(panel,[d]){plot(panel,[samples(181,i=>[2*i,0.5*Math.sin(radians(2*i))**2]),samples(181,i=>[2*i,0.5*Math.cos(radians(2*i))**2]),[[d,0],[d,0.5]]],{x:[0,360],y:[0,0.55],xLabel:'위상 (°)',yLabel:'에너지 (J)',legend:['K','U','현재 위상']});}}
 });
 
+Object.assign(labs,{reviewBoost1212:{fields:[['공통 속도 u',-3,3,1,'m/s',0.5]],calc:([u])=>'전체 운동량 '+fmt(5*u)+' kg·m/s · 전체 운동에너지 '+fmt(15+2.5*u*u)+' J · 질량중심 운동에너지 '+fmt(2.5*u*u)+' J · 상대 운동에너지 15 J · 상대속도 5 m/s'}});
+
 for(const panel of document.querySelectorAll('[data-lab]')){
  const {fields,calc}=labs[panel.dataset.lab];
  const inputs=fields.map(([name,min,max,value,unit,step=1])=>{
@@ -429,7 +446,7 @@ for(const item of questions){
 }
 document.querySelector('#copy').onclick=async()=>{
  const answers=questions.filter(q=>q.querySelector('textarea').value.trim()).map(q=>'Day '+q.dataset.q+' '+q.querySelector('summary').textContent+'\n'+q.querySelector('textarea').value);
- const record=['물리학과 화학 학습 기록','https://hexagonrose.github.io/science-study-notes/','Day 1 100점, Day 2 90점, Day 3 오답 수정 후 100점. Day 4·5·6·7·8·9·10·11·12 수업 제공. 12/05 주간 복습 1 제공 · 답안 대기. 12/06 선택 복습 제공 · 답안 선택 제출. 다음 예정은 12/12 주간 복습, 12/14 감쇠진동.','물리 Day 2 재도전: 5(a) 미분 변수·부호·Jacobian transpose, 5(b) 미응답. Day 1·3 필수 재도전 완료. Day 4·5·6·7·8·9·10·11·12 답안 대기.','화학 Day 1 오답 재도전 정답 확인, Day 2 답안 제출 확인. 두 날 모두 점수 미확인.',...answers,answers.length?'위 풀이를 검토하고 틀린 부분은 먼저 힌트를 줘.':'이번에 첨부할 풀이가 없어. 물리 Day 2 재도전부터 힌트를 줘.','30분 수업, 수능형과 일반물리 유형 혼합, 연구 연결은 배운 범위에서 짧게.'].join('\n\n');
+ const record=['물리학과 화학 학습 기록','https://hexagonrose.github.io/science-study-notes/','Day 1 100점, Day 2 90점, Day 3 오답 수정 후 100점. Day 4·5·6·7·8·9·10·11·12 수업 제공. 12/05 주간 복습 1 제공 · 답안 대기. 12/06 선택 복습 제공 · 답안 선택 제출. 12/12 주간 복습 2 제공 · 답안 대기. 다음 예정은 12/14 감쇠진동.','물리 Day 2 재도전: 5(a) 미분 변수·부호·Jacobian transpose, 5(b) 미응답. Day 1·3 필수 재도전 완료. Day 4·5·6·7·8·9·10·11·12 답안 대기.','화학 Day 1 오답 재도전 정답 확인, Day 2 답안 제출 확인. 두 날 모두 점수 미확인.',...answers,answers.length?'위 풀이를 검토하고 틀린 부분은 먼저 힌트를 줘.':'이번에 첨부할 풀이가 없어. 물리 Day 2 재도전부터 힌트를 줘.','30분 수업, 수능형과 일반물리 유형 혼합, 연구 연결은 배운 범위에서 짧게.'].join('\n\n');
  const msg=document.querySelector('#message'),manual=document.querySelector('#manual');
  try{await navigator.clipboard.writeText(record);manual.hidden=true;msg.textContent='복사됨';}catch{manual.hidden=false;manual.value=record;manual.select();msg.textContent='선택된 기록을 복사해 줘.';}
 };
