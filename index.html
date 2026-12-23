@@ -17,7 +17,7 @@ article > .contents-link:last-child {margin-top:20px}
 <section><h2>물리학</h2><nav class="days" aria-label="물리학 목차"><a href="#day1"><small>Day 1</small><b>물리량, 단위와 차원 분석</b>완료 · 100점</a>
 <a href="#day2"><small>Day 2</small><b>스칼라와 벡터</b>기본 학습 완료 · 90점</a>
 <a href="#day3"><small>Day 3</small><b>운동학</b>오답 수정 후 완료 · 100점</a>
-<a href="#day4"><small>Day 4</small><b>뉴턴의 운동법칙</b>12/23 재시작 · 수능형 추가</a>
+<a href="#day4"><small>Day 4</small><b>뉴턴의 운동법칙</b>초회 66점 · 재도전 대기</a>
 <a href="#day5"><small>Day 5</small><b>힘의 평형, 마찰력과 장력</b>수업 제공 · 답안 대기</a>
 <a href="#day6"><small>Day 6</small><b>일과 운동에너지</b>수업 제공 · 답안 대기</a>
 <a href="#day7"><small>Day 7</small><b>보존력과 위치에너지</b>수업 제공 · 답안 대기</a>
@@ -97,7 +97,7 @@ article > .contents-link:last-child {margin-top:20px}
 <details data-q="3-6"><summary>6 · 상 · 보너스　질량과 timestep</summary><p>결합 강성이 같고 질량비가 1:16인 진동자의 안정성 한계 timestep 비율을 구하라.</p></details>
 <h3>채점 기록</h3><p>초회 90점, 오답 재도전 후 100점. 보너스 정답, 필수 재도전 완료. 속력 변화율의 부호, 복소수 켤레근과 절댓값, 안정 조건과 경계, 질량비에 따른 timestep 한계, 안정성과 정확도의 차이를 수정했다. Hessian, 정상모드, 액체의 INM 분석은 이후로 보류한다.</p><a class="contents-link" href="#contents">전체 목차</a></article>
 <article id="day4"><a class="contents-link" href="#contents">전체 목차</a><time datetime="2026-12-01">Day 4 · 2026.12.01 · 30분</time><h2>뉴턴의 운동법칙</h2>
-<p class="status">12/23 재시작 · 기본 1~4번과 수능형 6번을 먼저 풀고, 시간에 따라 변하는 힘을 적분해 보고 싶으면 5번에 도전하자.</p>
+<p class="status">12/23 초회 66/100점 · 1~4번과 수능형 6번 각 20점. 선택 5번은 별도 평가.</p>
 <h3>속력 변화에서 힘으로</h3><p>속도가 0이 아닌 순간에 속력의 변화율은 <b>(v · a) / |v|</b>다. 가속도가 속도와 수직이면 그 순간 속력은 그대로지만 운동 방향은 달라질 수 있다.</p>
 <ol><li><b>관성</b> — 관성계에서 알짜힘이 0이면 속도 벡터가 일정하다. 등속 직선 운동도 여기에 포함된다.</li><li><b>가속도</b> — 알짜힘은 운동량 p = mv의 시간 변화율이다. 질량이 일정하면 ΣF = ma이며, 1 N = 1 kg·m/s²이다.</li><li><b>작용·반작용</b> — 발이 땅을 뒤로 밀 때 땅이 발을 앞으로 민다. 두 힘은 서로 다른 물체에 작용한다. 한 물체에 작용하는 여러 힘의 합이 0이면 그 물체는 힘의 평형 상태다.</li></ol>
 <div class="lab" data-lab="force"><h4>힘과 질량을 바꿔 보기</h4></div>
@@ -117,6 +117,9 @@ article > .contents-link:last-child {margin-top:20px}
 <p>오른쪽이 양의 방향이다. 1초일 때 A가 B를 미는 힘의 크기는 9 N이다. 옳은 것만을 있는 대로 고른 것은?</p>
 <p>ㄱ. F의 크기는 12 N이다.<br>ㄴ. A의 질량은 B의 질량의 3배이다.<br>ㄷ. 3초일 때 A가 B를 미는 힘의 크기는 11 N이다.</p>
 <p>① ㄱ　 ② ㄴ　 ③ ㄱ, ㄷ　 ④ ㄴ, ㄷ　 ⑤ ㄱ, ㄴ, ㄷ</p><p>선택한 번호와 각 보기의 판단 근거를 적어 보자.</p></details>
+<h3>채점 기록 · 12/23</h3>
+<p>1번 12점 · 2번 16점 · 3번 20점 · 4번 18점 · 6번 0점. 수능형은 정답 번호 기준으로 채점했다.</p>
+<ul><li>1(b,c) · 평형인 이유를 설명하고 중력의 작용 주체와 대상을 바꿔 보자.</li><li>2(b,c) · 가속도의 크기와 속도·가속도의 내적을 계산하자.</li><li>4(a) · 세 구간의 가속도를 부호와 함께 쓰자.</li><li>6번 · 두 물체 전체와 B 하나에 대한 운동방정식을 각 구간별로 세워 보자. 보기별 근거와 번호를 제출하자.</li><li>선택 5(c) · 한 주기 뒤의 위치와 속도를 값으로 쓰자.</li></ul>
 <h3>연구와 연결하기 · 원자의 운동</h3><p>위치에 따라 에너지가 변하면 원자 i의 힘은 Fᵢ = −∇ᵢE다. MD에서는 그 힘으로 가속도 Fᵢ/mᵢ를 구해 위치와 속도를 갱신한다. 같은 힘이면 가벼운 원자일수록 가속도가 크다.</p><a class="contents-link" href="#contents">전체 목차</a></article>
 <article id="day5"><a class="contents-link" href="#contents">전체 목차</a><time datetime="2026-12-02">Day 5 · 2026.12.02 · 30분</time><h2>힘의 평형, 마찰력과 장력</h2>
 <h3>경사면에 맞춰 좌표축 잡기</h3><p>경사면 아래쪽을 양으로 잡으면 중력의 평행 성분은 mg sin θ, 면 안쪽 성분은 mg cos θ다. 추가 외력과 마찰이 없고 물체가 면과 접촉하면 N = mg cos θ, a = g sin θ가 된다.</p>
@@ -610,7 +613,7 @@ for(const item of questions){
 }
 document.querySelector('#copy').onclick=async()=>{
  const answers=questions.filter(q=>q.querySelector('textarea').value.trim()).map(q=>'Day '+q.dataset.q+' '+q.querySelector('summary').textContent+'\n'+q.querySelector('textarea').value);
- const record=['물리학과 화학 학습 기록','https://hexagonrose.github.io/science-study-notes/','Day 1 100점, Day 2 90점, Day 3 오답 수정 후 100점. Day 4·5·6·7·8·9·10·11·12·13·14·15·16·17·18·19·20 수업 제공. 12/05 주간 복습 1 제공 · 답안 대기. 12/06 선택 복습 제공 · 답안 선택 제출. 12/12 주간 복습 2 제공 · 답안 대기. 12/13 선택 복습 제공. 12/19 주간 복습 3 제공 · 답안 대기. 12/20 선택 복습은 채팅 제공. 12/23 물리 Day 4부터 재시작, 6번 수능형 추가. 12/24 재학습 예정은 Day 5 힘의 평형, 마찰력과 장력.','물리 Day 2 재도전: 5(a) 미분 변수·부호·Jacobian transpose, 5(b) 미응답. Day 1·3 필수 재도전 완료. Day 4·5·6·7·8·9·10·11·12·13·14·15·16·17·18·19·20 답안 대기.','화학 Day 1 오답 재도전 정답 확인, Day 2 답안 제출 확인. 두 날 모두 점수 미확인.',...answers,answers.length?'위 풀이를 검토하고 틀린 부분은 먼저 힌트를 줘.':'이번에 첨부할 풀이가 없어. 물리 Day 2 재도전부터 힌트를 줘.','30분 수업, 수능형과 일반물리 유형 혼합, 연구 연결은 배운 범위에서 짧게.'].join('\n\n');
+ const record=['물리학과 화학 학습 기록','https://hexagonrose.github.io/science-study-notes/','Day 1 100점, Day 2 90점, Day 3 오답 수정 후 100점. Day 4·5·6·7·8·9·10·11·12·13·14·15·16·17·18·19·20 수업 제공. 12/05 주간 복습 1 제공 · 답안 대기. 12/06 선택 복습 제공 · 답안 선택 제출. 12/12 주간 복습 2 제공 · 답안 대기. 12/13 선택 복습 제공. 12/19 주간 복습 3 제공 · 답안 대기. 12/20 선택 복습은 채팅 제공. 12/23 물리 Day 4 초회 66점. 12/24 재학습 예정은 Day 5 힘의 평형, 마찰력과 장력.','물리 Day 2 재도전: 5(a) 미분 변수·부호·Jacobian transpose, 5(b) 미응답. Day 1·3 필수 재도전 완료. Day 4 재도전 1(b,c), 2(b,c), 4(a), 6번 및 선택 5(c). Day 5·6·7·8·9·10·11·12·13·14·15·16·17·18·19·20 답안 대기.','화학 Day 1 오답 재도전 정답 확인, Day 2 답안 제출 확인. 두 날 모두 점수 미확인.',...answers,answers.length?'위 풀이를 검토하고 틀린 부분은 먼저 힌트를 줘.':'이번에 첨부할 풀이가 없어. 물리 Day 4 재도전부터 힌트를 줘.','30분 수업, 수능형과 일반물리 유형 혼합, 연구 연결은 배운 범위에서 짧게.'].join('\n\n');
  const msg=document.querySelector('#message'),manual=document.querySelector('#manual');
  try{await navigator.clipboard.writeText(record);manual.hidden=true;msg.textContent='복사됨';}catch{manual.hidden=false;manual.value=record;manual.select();msg.textContent='선택된 기록을 복사해 줘.';}
 };
